@@ -30,3 +30,10 @@ npm run dev
 Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to
 GitHub Pages. `public/CNAME` sets the custom domain, and DNS for it is managed in Cloudflare, the same
 way as the documentation site.
+
+## Lighthouse
+
+Every pull request runs `.github/workflows/lighthouse.yml`: it builds the site, serves `dist/` with
+`vite preview` and audits `/`, `/fr/` and `/facturation-electronique/`. The Performance, Accessibility,
+Best Practices and SEO scores go to the run summary and to one pull request comment updated in place;
+the full reports are the `lighthouse-report` artifact. No score fails the job yet.
