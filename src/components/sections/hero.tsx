@@ -4,7 +4,6 @@ import { StickyNote } from '@/components/desk/props'
 import { Button } from '@/components/ui/button'
 import { sampleStory } from '@/components/desk/sample'
 import { useHome } from '@/i18n/home/context'
-import { en } from '@/i18n/home/en'
 import { fmt, rich } from '@/i18n/home/format'
 import { links, waitlistHref } from '@/lib/links'
 import { euro, monthName, shortDate, stampDate, useNow } from '@/lib/today'
@@ -97,8 +96,6 @@ function SampleInvoice() {
 // The entrances below are the `enter` classes from src/index.css rather than animation-library
 // props: the library writes its first frame into the markup as `style="opacity:0"`, and this
 // block holds the page's headline, which has to be legible in the HTML a crawler receives.
-// The headline is the product's line and stays in English on every language of the page, like the
-// name; everything around it is translated.
 export function Hero() {
     const { lang, copy } = useHome()
     const t = copy.hero
@@ -123,8 +120,8 @@ export function Hero() {
                         {t.badgeStatus}
                     </span>
                 </p>
-                <h1 lang={lang === 'en' ? undefined : 'en'} dir="ltr" className="enter mx-auto mt-7 max-w-4xl text-balance text-4xl font-semibold tracking-[-0.035em] [text-shadow:0_2px_24px_rgb(3_20_30/0.3)] sm:text-6xl lg:text-[80px] lg:leading-[1.02]">
-                    {en.hero.title}
+                <h1 className="enter mx-auto mt-7 max-w-4xl text-balance text-4xl font-semibold tracking-[-0.035em] [text-shadow:0_2px_24px_rgb(3_20_30/0.3)] sm:text-6xl lg:text-[80px] lg:leading-[1.02]">
+                    {t.title}
                 </h1>
                 <p className="enter mx-auto mt-6 max-w-xl text-pretty text-lg leading-relaxed text-[#ebeff2] sm:text-xl">
                     {t.lead}

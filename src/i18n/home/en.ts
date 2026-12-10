@@ -42,7 +42,6 @@ export const en = {
     hero: {
         badge: 'Cloud coming soon',
         badgeStatus: 'Waiting list open',
-        /** Shown in English on every page (the product's line, like its name); the translations are kept in case that changes. */
         title: 'The invoicing app that keeps up with you',
         lead: "Open-source invoicing and e-invoicing for freelancers, small businesses and their accountants. Host it yourself today, or join the waiting list for our cloud, which is coming soon.",
         tryDemo: 'Try the live demo',
