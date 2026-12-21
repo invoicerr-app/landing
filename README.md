@@ -28,9 +28,15 @@ npm run dev
 ## Audience measurement
 
 `invoicerr.app` is measured with a self-hosted, cookieless [Umami](https://umami.is) at
-`stats.invoicerr.app`, only when the build has a website ID. Set the repository variable
-`UMAMI_WEBSITE_ID` (read as `VITE_UMAMI_WEBSITE_ID`) and redeploy. Unset, nothing is loaded or sent.
+`stats.invoicerr.app`, only when the build has a website ID. Unset, nothing is loaded or sent.
 `my.invoicerr.app`, served from the same build, is never measured.
+
+Before turning it on,
+[invoicerr-app/invoicerr#1237](https://github.com/invoicerr-app/invoicerr/pull/1237) must be deployed
+(it publishes the page the footer links to), and Section 10 of the Privacy Policy, Section 8 of the
+Cookies and Acceptable Use Policy and the translations of both must be updated: they currently state
+that the site loads no analytics. Only then set the repository variable `UMAMI_WEBSITE_ID` (read as
+`VITE_UMAMI_WEBSITE_ID`) and redeploy.
 
 ## Deployment
 
