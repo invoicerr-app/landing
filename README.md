@@ -25,6 +25,13 @@ npm run dev
 - `src/lib/pricing.ts` holds the cloud prices, in euros excluding VAT. The pricing section, the FAQ and the
   `offers` and `FAQPage` structured data in `index.html` all state them; change them together.
 
+## Audience measurement
+
+`invoicerr.app` is measured with a self-hosted, cookieless [Umami](https://umami.is) at
+`stats.invoicerr.app`, only when the build has a website ID. Set the repository variable
+`UMAMI_WEBSITE_ID` (read as `VITE_UMAMI_WEBSITE_ID`) and redeploy. Unset, nothing is loaded or sent.
+`my.invoicerr.app`, served from the same build, is never measured.
+
 ## Deployment
 
 Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to

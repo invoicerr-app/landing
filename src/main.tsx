@@ -1,5 +1,6 @@
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import { RouterProvider, createRouter } from '@tanstack/react-router'
+import { loadAnalytics } from './lib/analytics'
 import { routeTree } from './routeTree.gen'
 import './index.css'
 
@@ -29,3 +30,5 @@ if (container.firstChild) {
 } else {
   createRoot(container).render(app)
 }
+
+loadAnalytics()
