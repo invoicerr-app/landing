@@ -121,7 +121,8 @@ export function Hero() {
                     </span>
                 </p>
                 <h1 className="enter mx-auto mt-7 max-w-4xl text-balance text-4xl font-semibold tracking-[-0.035em] [text-shadow:0_2px_24px_rgb(3_20_30/0.3)] sm:text-6xl lg:text-[80px] lg:leading-[1.02]">
-                    {t.title}
+                    {/* Keeps the browser from wrapping "self-hosted" at its hyphen. */}
+                    {t.title.split(/(self-hosted)/i).map((part, i) => (i % 2 ? <span key={i} className="whitespace-nowrap">{part}</span> : part))}
                 </h1>
                 <p className="enter mx-auto mt-6 max-w-xl text-pretty text-lg leading-relaxed text-[#ebeff2] sm:text-xl">
                     {t.lead}
