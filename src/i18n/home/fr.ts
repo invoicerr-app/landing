@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: 'Auto-hébergé',
         badgeStatus: 'Gratuit',
         title: "Hébergez-le dès aujourd'hui, gratuitement sous AGPL-3.0",
-        lead: "Invoicerr est né auto-hébergé et l'est resté. Faites-le tourner avec Docker sur votre propre machine, gratuitement et pour toujours. Ou laissez-nous l'héberger pour vous et oubliez la maintenance.",
+        lead: "Invoicerr est né auto-hébergé et l'est resté. Faites-le tourner avec Docker sur votre propre machine, gratuitement et pour toujours. Notre cloud, qui arrive bientôt, s'occupera de la maintenance à votre place.",
         facts: [
             { title: 'Une image, deux architectures.', body: 'Compilée pour amd64 et arm64. Elle tourne sur un VPS, un NAS ou un Raspberry Pi 64 bits (modèle 3 ou plus récent).' },
             { title: 'Un chart Helm quand un seul serveur ne suffit plus.', body: 'Rôles API et worker séparés, votre propre PostgreSQL et Redis, votre propre ingress.' },

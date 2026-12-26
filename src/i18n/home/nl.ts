@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: "Zelf gehost",
         badgeStatus: "Gratis",
         title: "Host het vandaag zelf, gratis onder AGPL-3.0",
-        lead: "Invoicerr begon als zelf gehost project en is dat nog steeds. Draai het met Docker op je eigen machine, gratis, voor altijd. Of laat ons het voor je draaien en sla het onderhoud over.",
+        lead: "Invoicerr begon als zelf gehost project en is dat nog steeds. Draai het met Docker op je eigen machine, gratis, voor altijd. Onze cloud komt binnenkort en neemt het onderhoud dan van je over.",
         facts: [
             { title: "Eén image, twee architecturen.", body: "Gebouwd voor amd64 en arm64. Het draait op een VPS, een NAS of een 64-bit Raspberry Pi (3 en nieuwer)." },
             { title: "Een Helm-chart als één host niet genoeg is.", body: "Aparte API- en workerrollen, je eigen PostgreSQL en Redis, je eigen ingress." },

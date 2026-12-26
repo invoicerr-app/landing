@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: "Alojamento próprio",
         badgeStatus: "Gratuito",
         title: "Aloje-o hoje, gratuitamente, sob AGPL-3.0",
-        lead: "O Invoicerr nasceu como projeto para alojamento próprio e continua a sê-lo. Execute-o com Docker na sua própria máquina, gratuitamente, para sempre. Ou deixe-nos executá-lo por si e esqueça a manutenção.",
+        lead: "O Invoicerr nasceu como projeto para alojamento próprio e continua a sê-lo. Execute-o com Docker na sua própria máquina, gratuitamente, para sempre. A nossa cloud chega em breve e tratará da manutenção por si.",
         facts: [
             { title: "Uma imagem, duas arquiteturas.", body: "Compilada para amd64 e arm64. Funciona num VPS, num NAS ou num Raspberry Pi de 64 bits (3 ou mais recente)." },
             { title: "Um chart Helm quando um servidor não chega.", body: "Funções de API e de worker separadas, o seu próprio PostgreSQL e Redis, o seu próprio ingress." },

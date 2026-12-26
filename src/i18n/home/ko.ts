@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: '셀프 호스팅',
         badgeStatus: '무료',
         title: '지금 바로 셀프 호스팅, AGPL-3.0으로 무료',
-        lead: 'Invoicerr는 셀프 호스팅 프로젝트로 시작했고 지금도 그렇습니다. Docker로 직접 관리하는 서버에서 영구 무료로 실행하세요. 또는 운영을 저희에게 맡기고 유지 관리 부담을 덜 수도 있습니다.',
+        lead: 'Invoicerr는 셀프 호스팅 프로젝트로 시작했고 지금도 그렇습니다. Docker로 직접 관리하는 서버에서 영구 무료로 실행하세요. 곧 오픈할 클라우드에서는 유지 관리를 저희가 맡습니다.',
         facts: [
             { title: '하나의 이미지, 두 가지 아키텍처.', body: 'amd64와 arm64용으로 빌드됩니다. VPS, NAS, 64비트 Raspberry Pi(3 이상)에서 실행됩니다.' },
             { title: '호스트 하나로 부족할 때는 Helm 차트.', body: 'API와 워커 역할 분리, 직접 관리하는 PostgreSQL과 Redis, 직접 구성하는 인그레스.' },

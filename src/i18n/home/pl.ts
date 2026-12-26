@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: 'Własny serwer',
         badgeStatus: 'Za darmo',
         title: 'Uruchom go u siebie już dziś, za darmo na licencji AGPL-3.0',
-        lead: 'Invoicerr powstał z myślą o własnym serwerze i tak zostało. Uruchom go w Dockerze na swoim sprzęcie, za darmo i bez limitu czasu. Albo powierz go nam i miej utrzymanie z głowy.',
+        lead: 'Invoicerr powstał z myślą o własnym serwerze i tak zostało. Uruchom go w Dockerze na swoim sprzęcie, za darmo i bez limitu czasu. Nasza chmura wkrótce ruszy i przejmie utrzymanie za Ciebie.',
         facts: [
             { title: 'Jeden obraz, dwie architektury.', body: 'Zbudowany dla amd64 i arm64. Działa na VPS, serwerze NAS lub 64-bitowym Raspberry Pi (od wersji 3).' },
             { title: 'Chart Helm, gdy jeden serwer nie wystarcza.', body: 'Osobne role API i workera, własny PostgreSQL i Redis, własny ingress.' },

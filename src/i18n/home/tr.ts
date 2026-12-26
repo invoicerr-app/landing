@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: "Kendi sunucunuzda",
         badgeStatus: "Ücretsiz",
         title: "Bugün kendi sunucunuzda çalıştırın, AGPL-3.0 ile ücretsiz",
-        lead: "Invoicerr kendi sunucunuzda barındırılan bir proje olarak başladı ve hâlâ öyle. Docker ile kendi makinenizde ücretsiz ve süresiz çalıştırın ya da bakımıyla uğraşmayın, sizin için biz çalıştıralım.",
+        lead: "Invoicerr kendi sunucunuzda barındırılan bir proje olarak başladı ve hâlâ öyle. Docker ile kendi makinenizde ücretsiz ve süresiz çalıştırın. Bulutumuz yakında geliyor ve bakımı sizin yerinize üstlenecek.",
         facts: [
             { title: "Tek imaj, iki mimari.", body: "amd64 ve arm64 için derlenir. Bir VPS, bir NAS veya 64 bit bir Raspberry Pi (3 ve üzeri) üzerinde çalışır." },
             { title: "Tek sunucu yetmediğinde bir Helm chart.", body: "Ayrı API ve worker rolleri, kendi PostgreSQL ve Redis'iniz, kendi ingress'iniz." },

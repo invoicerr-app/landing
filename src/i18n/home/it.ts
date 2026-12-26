@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: 'Self-hosted',
         badgeStatus: 'Gratis',
         title: 'Installalo oggi sul tuo server, gratis con licenza AGPL-3.0',
-        lead: 'Invoicerr è nato come progetto self-hosted e lo è ancora. Eseguilo con Docker sulla tua macchina, gratis, per sempre. Oppure ci pensiamo noi, manutenzione compresa.',
+        lead: 'Invoicerr è nato come progetto self-hosted e lo è ancora. Eseguilo con Docker sulla tua macchina, gratis, per sempre. Il nostro cloud arriva presto e si occuperà della manutenzione al posto tuo.',
         facts: [
             { title: "Un'immagine, due architetture.", body: 'Compilata per amd64 e arm64. Funziona su un VPS, un NAS o un Raspberry Pi a 64 bit (dal 3 in poi).' },
             { title: 'Un chart Helm quando un solo host non basta.', body: 'Ruoli API e worker separati, il tuo PostgreSQL e Redis, il tuo ingress.' },
