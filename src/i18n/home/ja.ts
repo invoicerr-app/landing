@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr：フリーランス、中小企業、そしてその税理士・会計士のためのオープンソースの請求書・電子インボイス。",
+        title: "Invoicerr：セルフホストできるオープンソースの請求書ソフト",
         description: "フリーランス、中小企業、そしてその税理士・会計士のためのオープンソースの請求書・電子インボイス。",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: 'クラウド版は近日公開',
         badgeStatus: 'ウェイティングリスト受付中',
-        title: '仕事のペースについてくる請求書アプリ',
+        title: 'セルフホストできるオープンソース請求書アプリ',
         lead: "フリーランス、中小企業、そしてその税理士・会計士のためのオープンソースの請求書・電子インボイス。今すぐセルフホストで使い始めるか、近日公開予定のクラウド版のウェイティングリストにご登録ください。",
         tryDemo: 'ライブデモを試す',
         selfHostLine: 'またはDockerで{link}無料でセルフホスト{/link}できます',
@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: 'セルフホスト',
         badgeStatus: '無料',
         title: '今すぐセルフホスト、AGPL-3.0で無料',
-        lead: 'Invoicerrは最初から今まで、セルフホストのプロジェクトです。Dockerでお手元のマシンに置けば、ずっと無料。運用の手間を省きたいなら、私たちが代わりに運用します。',
+        lead: 'Invoicerrは最初から今まで、セルフホストのプロジェクトです。Dockerでお手元のマシンに置けば、ずっと無料。近日公開予定のクラウド版では、運用の手間を私たちが引き受けます。',
         facts: [
             { title: '1つのイメージで2つのアーキテクチャ。', body: 'amd64とarm64向けにビルドしています。VPS、NAS、64ビットのRaspberry Pi（3以降）で動作します。' },
             { title: '1台で足りないときはHelm chart。', body: 'APIとワーカーの役割を分離し、ご自身のPostgreSQL、Redis、Ingressを使えます。' },

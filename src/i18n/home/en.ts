@@ -14,7 +14,7 @@ import type { Plural } from './format'
 
 export const en = {
     meta: {
-        title: "Invoicerr: Open-source invoicing and e-invoicing for freelancers, small businesses and their accountants.",
+        title: "Invoicerr: open-source, self-hosted invoicing software",
         description: "Open-source invoicing and e-invoicing for freelancers, small businesses and their accountants.",
     },
     language: {
@@ -42,7 +42,7 @@ export const en = {
     hero: {
         badge: 'Cloud coming soon',
         badgeStatus: 'Waiting list open',
-        title: 'The invoicing app that keeps up with you',
+        title: 'Open-source, self-hosted invoicing',
         lead: "Open-source invoicing and e-invoicing for freelancers, small businesses and their accountants. Host it yourself today, or join the waiting list for our cloud, which is coming soon.",
         tryDemo: 'Try the live demo',
         selfHostLine: 'Or {link}self-host it free{/link} with Docker',
@@ -174,7 +174,7 @@ export const en = {
         badge: 'Self-hosted',
         badgeStatus: 'Free',
         title: 'Self-host it today, free under AGPL-3.0',
-        lead: 'Invoicerr started as a self-hosted project and still is one. Run it with Docker on your own machine, free, forever. Or let us run it for you and skip the upkeep.',
+        lead: 'Invoicerr started as a self-hosted project and still is one. Run it with Docker on your own machine, free, forever. Our cloud is coming soon and will take care of the upkeep for you.',
         facts: [
             { title: 'One image, two architectures.', body: 'Built for amd64 and arm64. It runs on a VPS, a NAS or a 64-bit Raspberry Pi (3 and newer).' },
             { title: 'A Helm chart when one host is not enough.', body: 'Separate API and worker roles, your own PostgreSQL and Redis, your own ingress.' },

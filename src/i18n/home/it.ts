@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr: Fatturazione e fatturazione elettronica open source, per freelance, piccole e medie imprese e i loro commercialisti.",
+        title: "Invoicerr: software di fatturazione open source e self-hosted",
         description: "Fatturazione e fatturazione elettronica open source, per freelance, piccole e medie imprese e i loro commercialisti.",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: 'Il cloud arriva presto',
         badgeStatus: "Lista d'attesa aperta",
-        title: "L'app di fatturazione che tiene il tuo passo",
+        title: "Fatturazione open source e self-hosted",
         lead: "Fatturazione e fatturazione elettronica open source, per freelance, piccole e medie imprese e i loro commercialisti. Installala oggi sul tuo server o iscriviti alla lista d'attesa del nostro cloud, che arriva presto.",
         tryDemo: 'Prova la demo dal vivo',
         selfHostLine: 'Oppure {link}installala gratis sul tuo server{/link} con Docker',
@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: 'Self-hosted',
         badgeStatus: 'Gratis',
         title: 'Installalo oggi sul tuo server, gratis con licenza AGPL-3.0',
-        lead: 'Invoicerr è nato come progetto self-hosted e lo è ancora. Eseguilo con Docker sulla tua macchina, gratis, per sempre. Oppure ci pensiamo noi, manutenzione compresa.',
+        lead: 'Invoicerr è nato come progetto self-hosted e lo è ancora. Eseguilo con Docker sulla tua macchina, gratis, per sempre. Il nostro cloud arriva presto e si occuperà della manutenzione al posto tuo.',
         facts: [
             { title: "Un'immagine, due architetture.", body: 'Compilata per amd64 e arm64. Funziona su un VPS, un NAS o un Raspberry Pi a 64 bit (dal 3 in poi).' },
             { title: 'Un chart Helm quando un solo host non basta.', body: 'Ruoli API e worker separati, il tuo PostgreSQL e Redis, il tuo ingress.' },

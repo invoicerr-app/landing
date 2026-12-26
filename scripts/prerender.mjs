@@ -22,7 +22,7 @@ const organization = {
     name: 'Invoicerr',
     url: `${SITE}/`,
     logo: `${SITE}/apple-touch-icon.png`,
-    description: 'Invoicerr is an open-source invoicing application, released under AGPL-3.0, that can be self-hosted or used as a hosted service.',
+    description: 'Invoicerr is an open-source invoicing application, released under AGPL-3.0, that can be self-hosted. A hosted version is coming soon and is not open yet.',
     sameAs: ['https://github.com/invoicerr-app/invoicerr', 'https://www.linkedin.com/company/invoicerr-app'],
 }
 const website = {

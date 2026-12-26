@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr：面向自由职业者、中小企业及其会计师的开源发票与电子发票软件。",
+        title: "Invoicerr：可自托管的开源发票软件",
         description: "面向自由职业者、中小企业及其会计师的开源发票与电子发票软件。",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: '云服务即将上线',
         badgeStatus: '候补名单已开放',
-        title: '跟得上您节奏的发票应用',
+        title: '可自托管的开源发票软件',
         lead: "面向自由职业者、中小企业及其会计师的开源发票与电子发票软件。现在即可自行托管，或加入候补名单，云服务即将上线。",
         tryDemo: '试用在线演示',
         selfHostLine: '或使用 Docker {link}免费自托管{/link}',
@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: '自托管',
         badgeStatus: '免费',
         title: '今天就自托管，基于 AGPL-3.0 免费使用',
-        lead: 'Invoicerr 最初就是一个自托管项目，现在依然如此。用 Docker 在您自己的机器上运行，永久免费。也可以交给我们运行，省去维护工作。',
+        lead: 'Invoicerr 最初就是一个自托管项目，现在依然如此。用 Docker 在您自己的机器上运行，永久免费。我们的云服务即将上线，届时由我们负责维护工作。',
         facts: [
             { title: '一个镜像，两种架构。', body: '为 amd64 和 arm64 构建。可运行在 VPS、NAS 或 64 位 Raspberry Pi（3 代及更新型号）上。' },
             { title: '单台主机不够用时，还有 Helm chart。', body: 'API 与 worker 角色分离，使用您自己的 PostgreSQL、Redis 和 ingress。' },

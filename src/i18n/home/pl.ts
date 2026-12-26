@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr: Fakturowanie i e-fakturowanie open source dla freelancerów, małych i średnich firm oraz ich księgowych.",
+        title: "Invoicerr: program do faktur open source na własnym serwerze",
         description: "Fakturowanie i e-fakturowanie open source dla freelancerów, małych i średnich firm oraz ich księgowych.",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: 'Chmura wkrótce',
         badgeStatus: 'Lista oczekujących otwarta',
-        title: 'Program do faktur, który nadąża za Tobą',
+        title: 'Faktury open source na własnym serwerze',
         lead: "Fakturowanie i e-fakturowanie open source dla freelancerów, małych i średnich firm oraz ich księgowych. Uruchom ją na własnym serwerze już dziś albo zapisz się na listę oczekujących do naszej chmury, która wkrótce ruszy.",
         tryDemo: 'Wypróbuj demo na żywo',
         selfHostLine: 'Albo {link}uruchom za darmo u siebie{/link} w Dockerze',
@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: 'Własny serwer',
         badgeStatus: 'Za darmo',
         title: 'Uruchom go u siebie już dziś, za darmo na licencji AGPL-3.0',
-        lead: 'Invoicerr powstał z myślą o własnym serwerze i tak zostało. Uruchom go w Dockerze na swoim sprzęcie, za darmo i bez limitu czasu. Albo powierz go nam i miej utrzymanie z głowy.',
+        lead: 'Invoicerr powstał z myślą o własnym serwerze i tak zostało. Uruchom go w Dockerze na swoim sprzęcie, za darmo i bez limitu czasu. Nasza chmura wkrótce ruszy i przejmie utrzymanie za Ciebie.',
         facts: [
             { title: 'Jeden obraz, dwie architektury.', body: 'Zbudowany dla amd64 i arm64. Działa na VPS, serwerze NAS lub 64-bitowym Raspberry Pi (od wersji 3).' },
             { title: 'Chart Helm, gdy jeden serwer nie wystarcza.', body: 'Osobne role API i workera, własny PostgreSQL i Redis, własny ingress.' },

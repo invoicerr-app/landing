@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr: Open-Source-Rechnungsstellung und E-Rechnung für Freiberufler, kleine und mittlere Unternehmen und ihre Steuerberater.",
+        title: "Invoicerr: Open-Source-Rechnungssoftware zum Selbsthosten",
         description: "Open-Source-Rechnungsstellung und E-Rechnung für Freiberufler, kleine und mittlere Unternehmen und ihre Steuerberater.",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: 'Cloud bald verfügbar',
         badgeStatus: 'Warteliste offen',
-        title: 'Die Rechnungssoftware, die mit Ihnen Schritt hält',
+        title: 'Rechnungen: Open Source und selbst gehostet',
         lead: "Open-Source-Rechnungsstellung und E-Rechnung für Freiberufler, kleine und mittlere Unternehmen und ihre Steuerberater. Hosten Sie sie schon heute selbst, oder tragen Sie sich in die Warteliste für unsere Cloud ein, die bald startet.",
         tryDemo: 'Live-Demo ausprobieren',
         selfHostLine: 'Oder mit Docker {link}kostenlos selbst hosten{/link}',
@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: 'Selbst gehostet',
         badgeStatus: 'Kostenlos',
         title: 'Heute selbst hosten, kostenlos unter AGPL-3.0',
-        lead: 'Invoicerr begann als Self-Hosting-Projekt und ist es bis heute. Betreiben Sie es mit Docker auf Ihrem eigenen Rechner, kostenlos und für immer. Oder überlassen Sie uns den Betrieb und sparen Sie sich die Wartung.',
+        lead: 'Invoicerr begann als Self-Hosting-Projekt und ist es bis heute. Betreiben Sie es mit Docker auf Ihrem eigenen Rechner, kostenlos und für immer. Unsere Cloud startet bald und wird Ihnen die Wartung abnehmen.',
         facts: [
             { title: 'Ein Image, zwei Architekturen.', body: 'Gebaut für amd64 und arm64. Läuft auf einem VPS, einem NAS oder einem 64-Bit-Raspberry Pi (ab Modell 3).' },
             { title: 'Ein Helm-Chart, wenn ein Host nicht reicht.', body: 'Getrennte API- und Worker-Rollen, Ihr eigenes PostgreSQL und Redis, Ihr eigener Ingress.' },

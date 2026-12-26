@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr: La facturation et la facture électronique open source, pour les indépendants, les TPE-PME et leurs experts-comptables.",
+        title: "Invoicerr : logiciel de facturation open source et auto-hébergé",
         description: "La facturation et la facture électronique open source, pour les indépendants, les TPE-PME et leurs experts-comptables.",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: 'Cloud bientôt disponible',
         badgeStatus: "Liste d'attente ouverte",
-        title: 'Le logiciel de facturation qui suit votre rythme',
+        title: 'La facturation open source et auto-hébergée',
         lead: "La facturation et la facture électronique open source, pour les indépendants, les TPE-PME et leurs experts-comptables. Hébergez-le vous-même dès aujourd'hui, ou inscrivez-vous sur la liste d'attente de notre cloud, qui arrive bientôt.",
         tryDemo: 'Essayer la démo en ligne',
         selfHostLine: 'Ou {link}hébergez-le gratuitement{/link} avec Docker',
@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: 'Auto-hébergé',
         badgeStatus: 'Gratuit',
         title: "Hébergez-le dès aujourd'hui, gratuitement sous AGPL-3.0",
-        lead: "Invoicerr est né auto-hébergé et l'est resté. Faites-le tourner avec Docker sur votre propre machine, gratuitement et pour toujours. Ou laissez-nous l'héberger pour vous et oubliez la maintenance.",
+        lead: "Invoicerr est né auto-hébergé et l'est resté. Faites-le tourner avec Docker sur votre propre machine, gratuitement et pour toujours. Notre cloud, qui arrive bientôt, s'occupera de la maintenance à votre place.",
         facts: [
             { title: 'Une image, deux architectures.', body: 'Compilée pour amd64 et arm64. Elle tourne sur un VPS, un NAS ou un Raspberry Pi 64 bits (modèle 3 ou plus récent).' },
             { title: 'Un chart Helm quand un seul serveur ne suffit plus.', body: 'Rôles API et worker séparés, votre propre PostgreSQL et Redis, votre propre ingress.' },

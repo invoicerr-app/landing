@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr: Serbest çalışanlar, küçük işletmeler ve onların mali müşavirleri için açık kaynaklı fatura ve e-fatura.",
+        title: "Invoicerr: kendi sunucunuzda açık kaynaklı fatura yazılımı",
         description: "Serbest çalışanlar, küçük işletmeler ve onların mali müşavirleri için açık kaynaklı fatura ve e-fatura.",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: "Bulut yakında geliyor",
         badgeStatus: "Bekleme listesi açık",
-        title: "Sizinle aynı hızda çalışan fatura uygulaması",
+        title: "Kendi sunucunuzda açık kaynaklı faturalama",
         lead: "Serbest çalışanlar, küçük işletmeler ve onların mali müşavirleri için açık kaynaklı fatura ve e-fatura. Bugün kendi sunucunuzda çalıştırın ya da yakında gelecek bulutumuz için bekleme listesine katılın.",
         tryDemo: "Canlı demoyu dene",
         selfHostLine: "Ya da Docker ile {link}kendi sunucunuzda ücretsiz çalıştırın{/link}",
@@ -160,7 +160,7 @@ const copy: HomeCopy = {
         badge: "Kendi sunucunuzda",
         badgeStatus: "Ücretsiz",
         title: "Bugün kendi sunucunuzda çalıştırın, AGPL-3.0 ile ücretsiz",
-        lead: "Invoicerr kendi sunucunuzda barındırılan bir proje olarak başladı ve hâlâ öyle. Docker ile kendi makinenizde ücretsiz ve süresiz çalıştırın ya da bakımıyla uğraşmayın, sizin için biz çalıştıralım.",
+        lead: "Invoicerr kendi sunucunuzda barındırılan bir proje olarak başladı ve hâlâ öyle. Docker ile kendi makinenizde ücretsiz ve süresiz çalıştırın. Bulutumuz yakında geliyor ve bakımı sizin yerinize üstlenecek.",
         facts: [
             { title: "Tek imaj, iki mimari.", body: "amd64 ve arm64 için derlenir. Bir VPS, bir NAS veya 64 bit bir Raspberry Pi (3 ve üzeri) üzerinde çalışır." },
             { title: "Tek sunucu yetmediğinde bir Helm chart.", body: "Ayrı API ve worker rolleri, kendi PostgreSQL ve Redis'iniz, kendi ingress'iniz." },
