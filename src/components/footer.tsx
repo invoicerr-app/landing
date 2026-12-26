@@ -4,6 +4,7 @@ import type { HomeCopy } from '@/i18n/home/en'
 import { useHome } from '@/i18n/home/context'
 import { fmt } from '@/i18n/home/format'
 import { HOME_LANGUAGES, LANGUAGE_INFO, homePath } from '@/i18n/home/languages'
+import { analyticsEnabled } from '@/lib/analytics'
 import { hostedLoginOpen, links } from '@/lib/links'
 import { cn } from '@/lib/utils'
 
@@ -59,6 +60,8 @@ function footerColumns(t: HomeCopy['footer'], home: string): { title: string; it
                 { label: t.items.dpa, href: links.dataProcessingAgreement },
                 { label: t.items.notice, href: links.legalNotice },
                 { label: t.items.cookies, href: links.cookiesAcceptableUse },
+                // The page exists in English only.
+                ...(analyticsEnabled ? [{ label: 'Website privacy', href: links.websitePrivacy, lang: 'en' }] : []),
             ],
         },
     ]

@@ -22,6 +22,7 @@ export const links = {
     dataProcessingAgreement: 'https://docs.invoicerr.app/docs/legal/data-processing-agreement',
     legalNotice: 'https://docs.invoicerr.app/docs/legal/legal-notice',
     cookiesAcceptableUse: 'https://docs.invoicerr.app/docs/legal/cookies-and-acceptable-use',
+    websitePrivacy: 'https://docs.invoicerr.app/website-privacy',
 } as const
 
 /**

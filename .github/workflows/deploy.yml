@@ -35,6 +35,10 @@ jobs:
 
       - name: Build landing page
         run: npm run build
+        env:
+          # Either one unset: the site ships without audience measurement.
+          VITE_UMAMI_URL: ${{ vars.UMAMI_URL }}
+          VITE_UMAMI_WEBSITE_ID: ${{ vars.UMAMI_WEBSITE_ID }}
 
       # The single-page fallback GitHub Pages serves for any unknown path is written by
       # scripts/prerender.mjs, at the end of `npm run build`: dist/index.html now carries the page
