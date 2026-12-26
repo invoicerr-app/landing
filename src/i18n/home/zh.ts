@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr：面向自由职业者、中小企业及其会计师的开源发票与电子发票软件。",
+        title: "Invoicerr：可自托管的开源发票软件",
         description: "面向自由职业者、中小企业及其会计师的开源发票与电子发票软件。",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: '云服务即将上线',
         badgeStatus: '候补名单已开放',
-        title: '跟得上您节奏的发票应用',
+        title: '可自托管的开源发票软件',
         lead: "面向自由职业者、中小企业及其会计师的开源发票与电子发票软件。现在即可自行托管，或加入候补名单，云服务即将上线。",
         tryDemo: '试用在线演示',
         selfHostLine: '或使用 Docker {link}免费自托管{/link}',

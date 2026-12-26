@@ -14,7 +14,7 @@ import type { Plural } from './format'
 
 export const en = {
     meta: {
-        title: "Invoicerr: Open-source invoicing and e-invoicing for freelancers, small businesses and their accountants.",
+        title: "Invoicerr: open-source, self-hosted invoicing software",
         description: "Open-source invoicing and e-invoicing for freelancers, small businesses and their accountants.",
     },
     language: {
@@ -42,7 +42,7 @@ export const en = {
     hero: {
         badge: 'Cloud coming soon',
         badgeStatus: 'Waiting list open',
-        title: 'The invoicing app that keeps up with you',
+        title: 'Open-source, self-hosted invoicing',
         lead: "Open-source invoicing and e-invoicing for freelancers, small businesses and their accountants. Host it yourself today, or join the waiting list for our cloud, which is coming soon.",
         tryDemo: 'Try the live demo',
         selfHostLine: 'Or {link}self-host it free{/link} with Docker',

@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr: Faturação e faturação eletrónica de código aberto, para trabalhadores independentes, pequenas e médias empresas e os seus contabilistas.",
+        title: "Invoicerr: software de faturação de código aberto e autoalojado",
         description: "Faturação e faturação eletrónica de código aberto, para trabalhadores independentes, pequenas e médias empresas e os seus contabilistas.",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: "A cloud chega em breve",
         badgeStatus: "Lista de espera aberta",
-        title: "A aplicação de faturação que acompanha o seu ritmo",
+        title: "Faturação de código aberto e autoalojada",
         lead: "Faturação e faturação eletrónica de código aberto, para trabalhadores independentes, pequenas e médias empresas e os seus contabilistas. Aloje-a hoje no seu servidor ou inscreva-se na lista de espera da nossa cloud, que chega em breve.",
         tryDemo: "Experimentar a demonstração",
         selfHostLine: "Ou {link}aloje-a gratuitamente{/link} com Docker",

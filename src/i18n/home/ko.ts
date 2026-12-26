@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr: 프리랜서, 중소기업과 회계사를 위한 오픈소스 청구서 및 전자 청구서.",
+        title: "Invoicerr: 직접 호스팅하는 오픈소스 청구서 소프트웨어",
         description: "프리랜서, 중소기업과 회계사를 위한 오픈소스 청구서 및 전자 청구서.",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: '클라우드 곧 오픈',
         badgeStatus: '대기자 명단 접수 중',
-        title: '업무 속도에 맞춰 따라오는 청구서 앱',
+        title: '직접 호스팅하는 오픈소스 청구서 앱',
         lead: "프리랜서, 중소기업과 회계사를 위한 오픈소스 청구서 및 전자 청구서. 지금 바로 직접 호스팅하거나, 곧 오픈할 클라우드 대기자 명단에 등록하세요.",
         tryDemo: '라이브 데모 체험하기',
         selfHostLine: '또는 Docker로 {link}무료로 셀프 호스팅{/link}하세요',

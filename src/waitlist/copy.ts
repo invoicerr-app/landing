@@ -2,9 +2,9 @@
 // English one. Same rule as the five country guides: the reader gets a page that was written for
 // them, not a string table run through a machine.
 //
-// The four warnings (not open yet, Polar's sandbox, draft legal documents, no real invoices) are
-// the reason this page exists as much as the form is. They say the same thing in every language: if
-// one of them reads vaguer here than it does in English, it is wrong.
+// The four warnings (not open yet, nothing to pay today, draft legal documents, demo not for real
+// invoices) are the reason this page exists as much as the form is. They say the same thing in every
+// language: if one of them reads vaguer here than it does in English, it is wrong.
 //
 // House rule, everywhere in this repository and in this copy: no em dashes.
 
@@ -60,26 +60,26 @@ const en: WaitlistCopy = {
     eyebrow: 'Waiting list',
     heading: 'The hosted version is coming soon',
     intro: [
-        'You clicked a button that does not lead anywhere yet, and that is on us. The hosted version of Invoicerr is not open: it is not open yet, and we will announce the date when it is ready. Until then there is nothing to subscribe to and nothing to pay.',
+        'You clicked a button that does not lead anywhere yet, and that is on us. The hosted version of Invoicerr is not open yet, and we will announce the date when it is ready. Until then there is nothing to subscribe to and nothing to pay.',
         'Leave your address below and we will write to you once, on the day it opens. Your country and the size of your company decide which national platform gets connected first, which is why both are asked.',
     ],
     warningsHeading: 'Four things to know before you leave your address',
     warnings: [
         {
             title: 'The hosted version is not open yet',
-            body: 'Not yet. What runs today is a closed beta, and the beta is not the hosted offer. The only thing this page does is remember you until then.',
+            body: 'Not yet. No hosted version runs today. The only thing this page does is remember you until it opens.',
         },
         {
-            title: "Billing runs in Polar's sandbox",
-            body: 'During the beta every payment goes through the sandbox of Polar, the payment provider. No card is ever charged, no subscription is real, and what looks like a receipt there is not one.',
+            title: 'There is nothing to pay today',
+            body: 'This page asks for no card and charges nothing. When the hosted version opens, payments will go through Stripe, the payment provider.',
         },
         {
             title: 'The legal documents are still marked as drafts',
-            body: 'The terms of service, the privacy policy and the data processing agreement all carry a draft banner. They are with a lawyer for review and they will change before the offer opens.',
+            body: 'The terms of service, the privacy policy and the data processing agreement all carry a draft banner. They have not been reviewed by counsel yet and they will change before the offer opens.',
         },
         {
-            title: 'Invoices issued from the beta must not be used for real',
-            body: 'Invoice numbering has to run without a gap, and invoices have to be kept for years. A beta running next to your real accounting would break both quietly. Use it to look at the product, not to bill a client.',
+            title: 'The demo is not for real invoices',
+            body: 'The public demo is reset every four hours. Use it to look at the product, not to bill a client.',
         },
     ],
     form: {
@@ -140,26 +140,26 @@ const fr: WaitlistCopy = {
     eyebrow: "Liste d'attente",
     heading: 'La version hébergée arrive bientôt',
     intro: [
-        "Vous avez cliqué sur un bouton qui ne mène encore nulle part, et c'est notre faute. La version hébergée d'Invoicerr n'est pas ouverte : elle n'est pas encore ouverte : nous annoncerons la date quand elle sera prête. D'ici là, il n'y a rien à souscrire et rien à payer.",
+        "Vous avez cliqué sur un bouton qui ne mène encore nulle part, et c'est notre faute. La version hébergée d'Invoicerr n'est pas encore ouverte : nous annoncerons la date quand elle sera prête. D'ici là, il n'y a rien à souscrire et rien à payer.",
         "Laissez votre adresse ci-dessous et nous vous écrirons une seule fois, le jour de l'ouverture. Votre pays et la taille de votre entreprise décident quelle plateforme nationale sera raccordée en premier : c'est pour cela que les deux sont demandés.",
     ],
     warningsHeading: 'Quatre choses à savoir avant de laisser votre adresse',
     warnings: [
         {
             title: 'La version hébergée n’est pas encore ouverte',
-            body: "Pas encore. Ce qui tourne aujourd'hui est une bêta fermée, et la bêta n'est pas l'offre hébergée. Tout ce que fait cette page, c'est se souvenir de vous jusque-là.",
+            body: "Pas encore. Aucune version hébergée ne tourne aujourd'hui. Tout ce que fait cette page, c'est se souvenir de vous jusqu'à l'ouverture.",
         },
         {
-            title: 'La facturation tourne dans le bac à sable de Polar',
-            body: "Pendant la bêta, tous les paiements passent par le bac à sable de Polar, le prestataire de paiement. Aucune carte n'est débitée, aucun abonnement n'est réel, et ce qui ressemble à un reçu n'en est pas un.",
+            title: "Il n'y a rien à payer aujourd'hui",
+            body: "Cette page ne demande aucune carte et ne débite rien. À l'ouverture de la version hébergée, les paiements passeront par Stripe, le prestataire de paiement.",
         },
         {
             title: 'Les documents légaux portent encore la mention « brouillon »',
-            body: "Les conditions générales, la politique de confidentialité et l'accord de sous-traitance portent tous un bandeau « brouillon ». Ils sont en relecture chez un juriste et ils changeront avant l'ouverture de l'offre.",
+            body: "Les conditions générales, la politique de confidentialité et l'accord de sous-traitance portent tous un bandeau « brouillon ». Ils n'ont pas encore été relus par un avocat et ils changeront avant l'ouverture de l'offre.",
         },
         {
-            title: 'Les factures émises depuis la bêta ne doivent pas servir pour de vrai',
-            body: "La numérotation des factures doit rester continue et les factures doivent être conservées plusieurs années. Une bêta qui tournerait à côté de votre comptabilité réelle casserait les deux sans prévenir. Servez-vous-en pour regarder le produit, pas pour facturer un client.",
+            title: 'La démo ne sert pas à facturer pour de vrai',
+            body: "La démo publique est remise à zéro toutes les quatre heures. Servez-vous-en pour regarder le produit, pas pour facturer un client.",
         },
     ],
     form: {
@@ -220,26 +220,26 @@ const de: WaitlistCopy = {
     eyebrow: 'Warteliste',
     heading: 'Die gehostete Version startet bald',
     intro: [
-        'Sie haben auf eine Schaltfläche geklickt, die noch nirgendwohin führt, und daran sind wir schuld. Die gehostete Version von Invoicerr ist nicht geöffnet: den Starttermin geben wir bekannt, sobald sie bereit ist. Bis dahin gibt es nichts zu buchen und nichts zu bezahlen.',
+        'Sie haben auf eine Schaltfläche geklickt, die noch nirgendwohin führt, und daran sind wir schuld. Die gehostete Version von Invoicerr ist noch nicht geöffnet: den Starttermin geben wir bekannt, sobald sie bereit ist. Bis dahin gibt es nichts zu buchen und nichts zu bezahlen.',
         'Hinterlassen Sie unten Ihre Adresse, dann schreiben wir Ihnen ein einziges Mal, am Tag des Starts. Ihr Land und die Größe Ihres Unternehmens entscheiden, welche nationale Plattform zuerst angebunden wird. Deshalb werden beide gefragt.',
     ],
     warningsHeading: 'Vier Dinge, die Sie wissen sollten, bevor Sie Ihre Adresse hinterlassen',
     warnings: [
         {
             title: 'Die gehostete Version ist noch nicht geöffnet',
-            body: 'Noch nicht. Was heute läuft, ist eine geschlossene Beta, und die Beta ist nicht das gehostete Angebot. Diese Seite tut nur eines: sich bis dahin an Sie erinnern.',
+            body: 'Noch nicht. Heute läuft keine gehostete Version. Diese Seite merkt sich Sie nur bis zum Start.',
         },
         {
-            title: 'Die Abrechnung läuft in der Sandbox von Polar',
-            body: 'Während der Beta laufen alle Zahlungen über die Sandbox von Polar, dem Zahlungsdienstleister. Es wird keine Karte belastet, kein Abonnement ist echt, und was dort wie ein Beleg aussieht, ist keiner.',
+            title: 'Heute ist nichts zu bezahlen',
+            body: 'Diese Seite fragt nach keiner Karte und bucht nichts ab. Sobald die gehostete Version startet, laufen die Zahlungen über Stripe, den Zahlungsdienstleister.',
         },
         {
             title: 'Die Rechtsdokumente tragen weiterhin den Vermerk Entwurf',
-            body: 'Die Nutzungsbedingungen, die Datenschutzerklärung und der Auftragsverarbeitungsvertrag tragen alle ein Entwurfs-Banner. Sie liegen zur Prüfung bei einer Anwältin, und sie werden sich vor dem Start des Angebots noch ändern.',
+            body: 'Die Nutzungsbedingungen, die Datenschutzerklärung und der Auftragsverarbeitungsvertrag tragen alle einen Entwurfshinweis. Sie wurden noch nicht anwaltlich geprüft und werden sich vor dem Start des Angebots ändern.',
         },
         {
-            title: 'Rechnungen aus der Beta dürfen nicht für echte Geschäfte verwendet werden',
-            body: 'Rechnungsnummern müssen lückenlos laufen, und Rechnungen müssen jahrelang aufbewahrt werden. Eine Beta neben Ihrer echten Buchhaltung würde beides stillschweigend brechen. Sehen Sie sich damit das Produkt an, stellen Sie damit keinem Kunden eine Rechnung.',
+            title: 'Die Demo ist nicht für echte Rechnungen',
+            body: 'Die öffentliche Demo wird alle vier Stunden zurückgesetzt. Nutzen Sie sie, um das Produkt anzusehen, nicht um Kunden Rechnungen zu stellen.',
         },
     ],
     form: {
@@ -307,19 +307,19 @@ const it: WaitlistCopy = {
     warnings: [
         {
             title: 'La versione ospitata non è ancora aperta',
-            body: "Non ancora. Quello che gira oggi è una beta chiusa, e la beta non è l'offerta ospitata. L'unica cosa che fa questa pagina è ricordarsi di te fino ad allora.",
+            body: "Non ancora. Oggi non è attiva nessuna versione ospitata. Questa pagina serve solo a ricordarsi di te fino all'apertura.",
         },
         {
-            title: 'La fatturazione gira nella sandbox di Polar',
-            body: "Durante la beta tutti i pagamenti passano dalla sandbox di Polar, il fornitore dei pagamenti. Nessuna carta viene addebitata, nessun abbonamento è reale, e quello che sembra una ricevuta non lo è.",
+            title: "Oggi non c'è nulla da pagare",
+            body: "Questa pagina non chiede nessuna carta e non addebita nulla. All'apertura della versione ospitata i pagamenti passeranno da Stripe, il fornitore dei pagamenti.",
         },
         {
             title: 'I documenti legali riportano ancora la dicitura bozza',
-            body: "I termini di servizio, l'informativa sulla privacy e l'accordo sul trattamento dei dati riportano tutti un banner di bozza. Sono in revisione presso un avvocato e cambieranno prima dell'apertura dell'offerta.",
+            body: "Le condizioni di servizio, l'informativa sulla privacy e l'accordo sul trattamento dei dati riportano tutti l'indicazione di bozza. Non sono ancora stati rivisti da un legale e cambieranno prima dell'apertura dell'offerta.",
         },
         {
-            title: 'Le fatture emesse dalla beta non vanno usate sul serio',
-            body: 'La numerazione delle fatture deve essere continua e le fatture vanno conservate per anni. Una beta che gira accanto alla tua contabilità reale romperebbe entrambe le cose senza dirlo. Usala per guardare il prodotto, non per fatturare a un cliente.',
+            title: 'La demo non serve per fatture vere',
+            body: 'La demo pubblica viene azzerata ogni quattro ore. Usala per vedere il prodotto, non per fatturare a un cliente.',
         },
     ],
     form: {
@@ -387,19 +387,19 @@ const pl: WaitlistCopy = {
     warnings: [
         {
             title: 'Wersja hostowana nie jest jeszcze otwarta',
-            body: 'Jeszcze nie. To, co działa dzisiaj, jest zamkniętą betą, a beta nie jest ofertą hostowaną. Jedyne, co robi ta strona, to pamięta o Tobie do tego czasu.',
+            body: 'Jeszcze nie. Dziś nie działa żadna wersja hostowana. Ta strona tylko zapamiętuje Cię do czasu otwarcia.',
         },
         {
-            title: 'Płatności działają w piaskownicy Polar',
-            body: 'W czasie bety wszystkie płatności przechodzą przez piaskownicę (sandbox) Polar, dostawcy płatności. Żadna karta nie jest obciążana, żadna subskrypcja nie jest prawdziwa, a to, co wygląda tam na potwierdzenie zapłaty, nim nie jest.',
+            title: 'Dziś nie ma za co płacić',
+            body: 'Ta strona nie prosi o kartę i niczego nie pobiera. Po otwarciu wersji hostowanej płatności będą przechodzić przez Stripe, dostawcę płatności.',
         },
         {
             title: 'Dokumenty prawne nadal są oznaczone jako projekty',
-            body: 'Regulamin, polityka prywatności i umowa powierzenia przetwarzania danych mają baner z adnotacją, że są projektami. Są w recenzji u prawnika i zmienią się przed otwarciem oferty.',
+            body: 'Regulamin, polityka prywatności i umowa powierzenia przetwarzania danych są oznaczone jako wersje robocze. Nie sprawdził ich jeszcze prawnik i zmienią się przed otwarciem oferty.',
         },
         {
-            title: 'Faktur wystawionych w becie nie wolno używać naprawdę',
-            body: 'Numeracja faktur musi być ciągła, a faktury trzeba przechowywać przez lata. Beta działająca obok prawdziwej księgowości po cichu złamałaby jedno i drugie. Obejrzyj na niej produkt, nie wystawiaj na niej faktury klientowi.',
+            title: 'Demo nie służy do prawdziwych faktur',
+            body: 'Publiczne demo jest zerowane co cztery godziny. Służy do obejrzenia produktu, nie do wystawiania faktur klientom.',
         },
     ],
     form: {
@@ -467,19 +467,19 @@ const pt: WaitlistCopy = {
     warnings: [
         {
             title: 'A versão alojada ainda não está aberta',
-            body: 'Ainda não. O que corre hoje é uma beta fechada, e a beta não é a oferta alojada. A única coisa que esta página faz é lembrar-se de si até lá.',
+            body: 'Ainda não. Hoje não há nenhuma versão alojada a funcionar. Esta página só serve para nos lembrarmos de si até à abertura.',
         },
         {
-            title: 'A faturação corre na sandbox da Polar',
-            body: 'Durante a beta todos os pagamentos passam pela sandbox da Polar, o fornecedor de pagamentos. Nenhum cartão é debitado, nenhuma subscrição é real, e o que ali parece um recibo não é um recibo.',
+            title: 'Hoje não há nada a pagar',
+            body: 'Esta página não pede nenhum cartão e não cobra nada. Quando a versão alojada abrir, os pagamentos passarão pela Stripe, o prestador de pagamentos.',
         },
         {
             title: 'Os documentos legais continuam marcados como rascunhos',
-            body: 'Os termos de serviço, a política de privacidade e o acordo de tratamento de dados têm todos um aviso de rascunho. Estão em revisão por um advogado e vão mudar antes da abertura da oferta.',
+            body: 'Os termos de serviço, a política de privacidade e o acordo de tratamento de dados têm todos a indicação de rascunho. Ainda não foram revistos por um advogado e vão mudar antes da abertura da oferta.',
         },
         {
-            title: 'As faturas emitidas a partir da beta não devem ser usadas a sério',
-            body: 'A numeração das faturas tem de ser contínua e as faturas têm de ser guardadas durante anos. Uma beta a correr ao lado da sua contabilidade real quebraria as duas coisas em silêncio. Use-a para ver o produto, não para faturar a um cliente.',
+            title: 'A demonstração não serve para faturas reais',
+            body: 'A demonstração pública é reposta a zero de quatro em quatro horas. Use-a para ver o produto, não para faturar a um cliente.',
         },
     ],
     form: {

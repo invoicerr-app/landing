@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr: Fakturowanie i e-fakturowanie open source dla freelancerów, małych i średnich firm oraz ich księgowych.",
+        title: "Invoicerr: program do faktur open source na własnym serwerze",
         description: "Fakturowanie i e-fakturowanie open source dla freelancerów, małych i średnich firm oraz ich księgowych.",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: 'Chmura wkrótce',
         badgeStatus: 'Lista oczekujących otwarta',
-        title: 'Program do faktur, który nadąża za Tobą',
+        title: 'Faktury open source na własnym serwerze',
         lead: "Fakturowanie i e-fakturowanie open source dla freelancerów, małych i średnich firm oraz ich księgowych. Uruchom ją na własnym serwerze już dziś albo zapisz się na listę oczekujących do naszej chmury, która wkrótce ruszy.",
         tryDemo: 'Wypróbuj demo na żywo',
         selfHostLine: 'Albo {link}uruchom za darmo u siebie{/link} w Dockerze',

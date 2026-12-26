@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr: Open-Source-Rechnungsstellung und E-Rechnung für Freiberufler, kleine und mittlere Unternehmen und ihre Steuerberater.",
+        title: "Invoicerr: Open-Source-Rechnungssoftware zum Selbsthosten",
         description: "Open-Source-Rechnungsstellung und E-Rechnung für Freiberufler, kleine und mittlere Unternehmen und ihre Steuerberater.",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: 'Cloud bald verfügbar',
         badgeStatus: 'Warteliste offen',
-        title: 'Die Rechnungssoftware, die mit Ihnen Schritt hält',
+        title: 'Rechnungen: Open Source und selbst gehostet',
         lead: "Open-Source-Rechnungsstellung und E-Rechnung für Freiberufler, kleine und mittlere Unternehmen und ihre Steuerberater. Hosten Sie sie schon heute selbst, oder tragen Sie sich in die Warteliste für unsere Cloud ein, die bald startet.",
         tryDemo: 'Live-Demo ausprobieren',
         selfHostLine: 'Oder mit Docker {link}kostenlos selbst hosten{/link}',

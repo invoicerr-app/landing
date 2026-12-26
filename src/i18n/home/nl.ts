@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr: Open-source facturatie en e-facturatie voor zzp'ers, kleine bedrijven en hun accountants.",
+        title: "Invoicerr: open-source facturatiesoftware die je zelf host",
         description: "Open-source facturatie en e-facturatie voor zzp'ers, kleine bedrijven en hun accountants.",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: "Cloud binnenkort beschikbaar",
         badgeStatus: "Wachtlijst open",
-        title: "De facturatie-app die je tempo bijhoudt",
+        title: "Open-source facturatie die je zelf host",
         lead: "Open-source facturatie en e-facturatie voor zzp'ers, kleine bedrijven en hun accountants. Host het vandaag zelf, of meld je aan voor de wachtlijst van onze cloud, die binnenkort komt.",
         tryDemo: "Probeer de live demo",
         selfHostLine: "Of {link}host het gratis zelf{/link} met Docker",

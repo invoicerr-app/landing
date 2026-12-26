@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr: Serbest çalışanlar, küçük işletmeler ve onların mali müşavirleri için açık kaynaklı fatura ve e-fatura.",
+        title: "Invoicerr: kendi sunucunuzda açık kaynaklı fatura yazılımı",
         description: "Serbest çalışanlar, küçük işletmeler ve onların mali müşavirleri için açık kaynaklı fatura ve e-fatura.",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: "Bulut yakında geliyor",
         badgeStatus: "Bekleme listesi açık",
-        title: "Sizinle aynı hızda çalışan fatura uygulaması",
+        title: "Kendi sunucunuzda açık kaynaklı faturalama",
         lead: "Serbest çalışanlar, küçük işletmeler ve onların mali müşavirleri için açık kaynaklı fatura ve e-fatura. Bugün kendi sunucunuzda çalıştırın ya da yakında gelecek bulutumuz için bekleme listesine katılın.",
         tryDemo: "Canlı demoyu dene",
         selfHostLine: "Ya da Docker ile {link}kendi sunucunuzda ücretsiz çalıştırın{/link}",

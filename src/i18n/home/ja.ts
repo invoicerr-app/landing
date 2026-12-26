@@ -2,7 +2,7 @@ import type { HomeCopy } from './en'
 
 const copy: HomeCopy = {
     meta: {
-        title: "Invoicerr：フリーランス、中小企業、そしてその税理士・会計士のためのオープンソースの請求書・電子インボイス。",
+        title: "Invoicerr：セルフホストできるオープンソースの請求書ソフト",
         description: "フリーランス、中小企業、そしてその税理士・会計士のためのオープンソースの請求書・電子インボイス。",
     },
     language: {
@@ -29,7 +29,7 @@ const copy: HomeCopy = {
     hero: {
         badge: 'クラウド版は近日公開',
         badgeStatus: 'ウェイティングリスト受付中',
-        title: '仕事のペースについてくる請求書アプリ',
+        title: 'セルフホストできるオープンソース請求書アプリ',
         lead: "フリーランス、中小企業、そしてその税理士・会計士のためのオープンソースの請求書・電子インボイス。今すぐセルフホストで使い始めるか、近日公開予定のクラウド版のウェイティングリストにご登録ください。",
         tryDemo: 'ライブデモを試す',
         selfHostLine: 'またはDockerで{link}無料でセルフホスト{/link}できます',
