@@ -33,10 +33,10 @@ export const CONTENT_PAGES: ContentPage[] = [
     {
         path: '/europe/e-invoicing-mandates',
         lang: 'en',
-        title: 'E-invoicing mandates in France, Germany, Italy, Poland and Portugal · Invoicerr',
+        title: 'E-invoicing in Europe: mandates by country · Invoicerr',
         description:
-            'Which of the five countries requires what, from when, and through which channel, with the EU rules behind them. Every date is cited to the law or the tax administration.',
-        name: 'E-invoicing mandates in France, Germany, Italy, Poland and Portugal',
+            'E-invoicing requirements by country for France, Germany, Italy, Poland and Portugal: who must comply, from when, through which channel, and the EU rules behind them.',
+        name: 'E-invoicing mandates in Europe: France, Germany, Italy, Poland and Portugal',
         breadcrumb: [{ name: 'E-invoicing mandates', path: '/europe/e-invoicing-mandates' }],
         label: 'E-invoicing mandates in Europe',
         blurb: 'The five countries side by side, and the EU rules behind them.',

@@ -12,7 +12,7 @@ import { A, Closing, GuideHero, GuideSection, H3, List, Quote, Sources, Strong, 
 export function EInvoicingMandatesEu() {
     return (
         <>
-            <GuideHero title="E-invoicing mandates in France, Germany, Italy, Poland and Portugal">
+            <GuideHero title="E-invoicing mandates in Europe: France, Germany, Italy, Poland and Portugal">
                 Which of the five countries requires what, from which date, and through which channel,
                 read from each country's law and tax administration. One table first, then what the table
                 cannot show: the three different ideas of what an obligation to e-invoice means, and the

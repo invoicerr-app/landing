@@ -40,13 +40,13 @@ Around them, the pages that span the five countries, and two that go deeper into
 ## Docs
 
 - [Documentation index for LLMs](https://docs.invoicerr.app/llms.txt): every documentation page, with a summary
-- [Docker installation](https://docs.invoicerr.app/docs/user-guide/docker-installation): the recommended way to self-host
-- [Country support matrix](https://docs.invoicerr.app/docs/developer-guide/country-support): identifiers, VAT rates, formats and channels per country
-- [API reference](https://docs.invoicerr.app/docs/developer-guide/api-reference)
+- [Docker installation](https://docs.invoicerr.app/docs/user-guide/docker-installation/): the recommended way to self-host
+- [Country support matrix](https://docs.invoicerr.app/docs/developer-guide/country-support/): identifiers, VAT rates, formats and channels per country
+- [API reference](https://docs.invoicerr.app/docs/developer-guide/api-reference/)
 
 ## Optional
 
 - [Source code](https://github.com/invoicerr-app/invoicerr)
-- [Changelog](https://docs.invoicerr.app/changelog)
-- [Terms of Service](https://docs.invoicerr.app/docs/legal/terms-of-service)
-- [Privacy Policy](https://docs.invoicerr.app/docs/legal/privacy-policy)
+- [Changelog](https://docs.invoicerr.app/changelog/)
+- [Terms of Service](https://docs.invoicerr.app/docs/legal/terms-of-service/)
+- [Privacy Policy](https://docs.invoicerr.app/docs/legal/privacy-policy/)
