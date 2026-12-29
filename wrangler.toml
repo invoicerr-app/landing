@@ -22,12 +22,9 @@ workers_dev = true
 #     the hostname back: a Redirect Rule runs before the Worker in the request pipeline.
 #   - the A and AAAA records for "my" had to go. A custom domain manages its own record, and
 #     Cloudflare refuses to attach one over records it did not create.
-# Off while invoicerr.app moves to the INVOICERR account (INVO-590): a custom domain needs an active
-# zone, and a failing deploy would also block the Pages deploy of the same job. The domain is attached
-# by hand once the zone is active; put these three lines back right after.
-# [[routes]]
-# pattern = "my.invoicerr.app"
-# custom_domain = true
+[[routes]]
+pattern = "my.invoicerr.app"
+custom_domain = true
 
 [assets]
 directory = "dist"
