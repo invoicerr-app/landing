@@ -9,7 +9,9 @@ import { CONTENT_PAGES, type ContentLanguage, type ContentPage } from '@/content
 // `hrefLang` and `lang`, because a French reader should know before clicking that the German guide
 // is in German.
 
-const COPY: Record<ContentLanguage, { heading: string; note: string; groups: Record<ContentPage['group'], string> }> = {
+type GuideGroup = Exclude<ContentPage['group'], 'comparison'>
+
+const COPY: Record<ContentLanguage, { heading: string; note: string; groups: Record<GuideGroup, string> }> = {
     en: {
         heading: 'The other guides',
         note: 'Each country guide is written in the language of the country it describes.',
@@ -42,7 +44,7 @@ const COPY: Record<ContentLanguage, { heading: string; note: string; groups: Rec
     },
 }
 
-const GROUP_ORDER: ContentPage['group'][] = ['europe', 'country', 'topic']
+const GROUP_ORDER: GuideGroup[] = ['europe', 'country', 'topic']
 
 export function GuideLinks({ current }: { current: string }) {
     const page = CONTENT_PAGES.find((entry) => entry.path === current)

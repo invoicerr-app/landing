@@ -40,7 +40,18 @@ function SitemapRoute() {
 
                 <h2 className={heading}>E-invoicing guides</h2>
                 <ul className={list}>
-                    {CONTENT_PAGES.map((page) => (
+                    {CONTENT_PAGES.filter((page) => page.group !== 'comparison').map((page) => (
+                        <li key={page.path}>
+                            <a href={`${page.path}/`} lang={page.lang} hrefLang={page.lang} className={link}>
+                                {page.label}
+                            </a>
+                        </li>
+                    ))}
+                </ul>
+
+                <h2 className={heading}>Comparisons</h2>
+                <ul className={list}>
+                    {CONTENT_PAGES.filter((page) => page.group === 'comparison').map((page) => (
                         <li key={page.path}>
                             <a href={`${page.path}/`} lang={page.lang} hrefLang={page.lang} className={link}>
                                 {page.label}
