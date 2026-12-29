@@ -187,6 +187,23 @@ export const CONTENT_PAGES: ContentPage[] = [
         // Retitled on 2026-12-27 and measured on 2027-01-27: drop this line after the measurement.
         notLinkedFrom: ['/europe/e-invoicing-mandates'],
     },
+    {
+        path: '/facturation-electronique/logiciel-open-source',
+        lang: 'fr',
+        title: 'Logiciel de facturation électronique open source · Invoicerr',
+        description:
+            'Envoi et réception par votre propre compte SUPER PDP, en bêta, avec un logiciel libre à héberger vous-même. Ce qui est testé et ce qu\'il vous reste à faire.',
+        name: 'Facturation électronique avec un logiciel open source',
+        breadcrumb: [
+            { name: 'Facturation électronique', path: '/facturation-electronique' },
+            { name: 'Logiciel open source', path: '/facturation-electronique/logiciel-open-source' },
+        ],
+        label: 'Facturation électronique open source',
+        blurb: 'Ce qu\'Invoicerr fait avec SUPER PDP et Iopole, en bêta, et ce qu\'il vous reste à faire.',
+        group: 'topic',
+        // Retitled on 2026-12-27 and measured on 2027-01-27: drop this line after the measurement.
+        notLinkedFrom: ['/europe/e-invoicing-mandates'],
+    },
 ]
 
 export function contentPage(path: string): ContentPage {
