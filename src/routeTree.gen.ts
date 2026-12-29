@@ -24,8 +24,8 @@ import { Route as WaitlistPlRouteImport } from './routes/waitlist.pl'
 import { Route as WaitlistItRouteImport } from './routes/waitlist.it'
 import { Route as WaitlistFrRouteImport } from './routes/waitlist.fr'
 import { Route as WaitlistDeRouteImport } from './routes/waitlist.de'
-import { Route as FacturationElectroniqueLogicielOpenSourceRouteImport } from './routes/facturation-electronique_.logiciel-open-source'
 import { Route as FacturationElectroniquePlateformeAgreeeRouteImport } from './routes/facturation-electronique_.plateforme-agreee'
+import { Route as FacturationElectroniqueLogicielOpenSourceRouteImport } from './routes/facturation-electronique_.logiciel-open-source'
 import { Route as EuropeVidaRouteImport } from './routes/europe.vida'
 import { Route as EuropeEInvoicingMandatesRouteImport } from './routes/europe.e-invoicing-mandates'
 import { Route as ERechnungXrechnungRouteImport } from './routes/e-rechnung_.xrechnung'
@@ -107,16 +107,16 @@ const WaitlistDeRoute = WaitlistDeRouteImport.update({
   path: '/waitlist/de',
   getParentRoute: () => rootRouteImport,
 } as any)
-const FacturationElectroniqueLogicielOpenSourceRoute =
-  FacturationElectroniqueLogicielOpenSourceRouteImport.update({
-    id: '/facturation-electronique_/logiciel-open-source',
-    path: '/facturation-electronique/logiciel-open-source',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const FacturationElectroniquePlateformeAgreeeRoute =
   FacturationElectroniquePlateformeAgreeeRouteImport.update({
     id: '/facturation-electronique_/plateforme-agreee',
     path: '/facturation-electronique/plateforme-agreee',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FacturationElectroniqueLogicielOpenSourceRoute =
+  FacturationElectroniqueLogicielOpenSourceRouteImport.update({
+    id: '/facturation-electronique_/logiciel-open-source',
+    path: '/facturation-electronique/logiciel-open-source',
     getParentRoute: () => rootRouteImport,
   } as any)
 const EuropeVidaRoute = EuropeVidaRouteImport.update({
@@ -426,18 +426,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WaitlistDeRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/facturation-electronique_/logiciel-open-source': {
-      id: '/facturation-electronique_/logiciel-open-source'
-      path: '/facturation-electronique/logiciel-open-source'
-      fullPath: '/facturation-electronique/logiciel-open-source'
-      preLoaderRoute: typeof FacturationElectroniqueLogicielOpenSourceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/facturation-electronique_/plateforme-agreee': {
       id: '/facturation-electronique_/plateforme-agreee'
       path: '/facturation-electronique/plateforme-agreee'
       fullPath: '/facturation-electronique/plateforme-agreee'
       preLoaderRoute: typeof FacturationElectroniquePlateformeAgreeeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/facturation-electronique_/logiciel-open-source': {
+      id: '/facturation-electronique_/logiciel-open-source'
+      path: '/facturation-electronique/logiciel-open-source'
+      fullPath: '/facturation-electronique/logiciel-open-source'
+      preLoaderRoute: typeof FacturationElectroniqueLogicielOpenSourceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/europe/vida': {
