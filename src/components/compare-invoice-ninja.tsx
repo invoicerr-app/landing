@@ -42,7 +42,7 @@ export function CompareInvoiceNinja() {
                 <H3>Choose Invoicerr if</H3>
                 <List>
                     <li>you want an OSI-approved open-source license (AGPL-3.0);</li>
-                    <li>you self-host and want no paid license for branding or e-invoice files;</li>
+                    <li>you self-host and want every feature without buying a license;</li>
                     <li>you handle purchasing too: purchase orders, goods receipts, received invoices;</li>
                     <li>you are comfortable running a beta.</li>
                 </List>
@@ -79,12 +79,12 @@ export function CompareInvoiceNinja() {
                         [
                             'E-invoice formats',
                             <A href={WHAT_YOU_GET}>Factur-X, UBL, CII, XRechnung, Peppol BIS, FatturaPA, FA(3)</A>,
-                            <A href={NINJA_EINVOICING}>Peppol BIS (UBL), XRechnung, ZUGFeRD, Facturae, EN 16931; FatturaPA in development</A>,
+                            <A href={NINJA_EINVOICING}>Peppol BIS (UBL), XRechnung, ZUGFeRD, Facturae, EN 16931; FatturaPA files (SdI delivery not live yet). Hosted: part of the Enterprise plan</A>,
                         ],
                         [
                             'Peppol network',
                             'Creates the files. Sending needs a third-party access point account and is only tested in a sandbox. Receiving over Peppol is not offered.',
-                            <A href={NINJA_EINVOICING}>Send and receive; on self-hosted, white-label license plus paid credits</A>,
+                            <A href={NINJA_EINVOICING}>Send and receive. Hosted: Enterprise plan, 250 credits included. Self-hosted: white-label license plus paid credits</A>,
                         ],
                         [
                             'Bank transactions',
@@ -108,7 +108,7 @@ export function CompareInvoiceNinja() {
                     </Point>
                     <Point title={<A href={NINJA_PRICING}>Native apps</A>}> for macOS, Windows, Linux, iOS and Android.</Point>
                     <Point title={<A href={NINJA_FEATURES}>Many more payment gateways</A>}>, including Square, GoCardless and Authorize.net.</Point>
-                    <Point title={<A href={NINJA_EINVOICING}>Peppol sending and receiving</A>}> in 37+ countries.</Point>
+                    <Point title={<A href={NINJA_EINVOICING}>Peppol sending and receiving</A>}> in 37+ countries, on the hosted Enterprise plan (250 credits included) or self-hosted with a white-label license and paid credits.</Point>
                     <Point title={<A href={NINJA_PRICING}>Connected to your other tools</A>}>: Zapier, Make and n8n (Pro and up), bank sync (Enterprise).</Point>
                 </Strengths>
             </GuideSection>
@@ -116,8 +116,8 @@ export function CompareInvoiceNinja() {
             <GuideSection title="Where Invoicerr is stronger">
                 <Strengths>
                     <Point title={<A href={`${INVOICERR}/blob/main/LICENSE`}>AGPL-3.0</A>}>, an OSI-approved open-source license.</Point>
-                    <Point title={<A href={`${DOCS}/user-guide/self-hosting-billing/`}>No subscription or white-label fee when self-hosted</A>}>.</Point>
-                    <Point title={<A href={WHAT_YOU_GET}>E-invoice files built in</A>}>, including Italy's FatturaPA and Poland's FA(3). Invoicerr charges nothing per file; a third-party platform may charge for sending.</Point>
+                    <Point title={<A href={`${DOCS}/user-guide/self-hosting-billing/`}>No subscription or license fee when self-hosted</A>}>.</Point>
+                    <Point title={<A href={WHAT_YOU_GET}>Poland's FA(3) format</A>}> is built in. Invoice Ninja's <A href={NINJA_EINVOICING}>e-invoicing page</A> does not list it and says it covers Poland through Peppol, with no direct KSeF connection.</Point>
                     <Point title={<A href={WHAT_YOU_GET}>Purchasing in the same place</A>}>: purchase orders, goods receipts, and received invoices read by OCR for you to approve.</Point>
                     <Point title={<A href={WHAT_YOU_GET}>Archiving and backups</A>}>: a legal archive per issued document with the country's retention period, and encrypted scheduled backups.</Point>
                     <Point title={<A href={WHAT_YOU_GET}>Single sign-on and several companies</A>}>: OpenID Connect, roles and multi-company on your own server.</Point>
@@ -132,6 +132,7 @@ export function CompareInvoiceNinja() {
                     <li>
                         There is no one-click import from Invoice Ninja. You can <A href={`${DOCS}/user-guide/billing/migrating-from-another-tool/`}>import past invoices from CSV, Factur-X, UBL or CII files and continue your numbering</A>.
                     </li>
+                    <li>The client portal and the signature page show a small "Powered by Invoicerr" line, and there is no setting to remove it.</li>
                 </List>
                 <p>
                     <A href={`${DOCS}/user-guide/docker-installation/`}>Self-host Invoicerr with Docker</A> · <A href="https://my.invoicerr.app">Join the cloud waiting list</A>
