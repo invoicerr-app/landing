@@ -26,8 +26,7 @@ export interface ContentPage {
     label: string
     /** One line under that link text, same language as the label. */
     blurb: string
-    /** `comparison` pages are listed on /sitemap/ only, not in the block at the foot of the guides. */
-    group: 'country' | 'europe' | 'topic' | 'comparison'
+    group: 'country' | 'europe' | 'topic'
 }
 
 export const CONTENT_PAGES: ContentPage[] = [
@@ -171,18 +170,6 @@ export const CONTENT_PAGES: ContentPage[] = [
         label: 'XRechnung oder ZUGFeRD?',
         blurb: 'Welches Format an welchen Empfänger, über welchen Weg.',
         group: 'topic',
-    },
-    {
-        path: '/compare/invoice-ninja',
-        lang: 'en',
-        title: 'Invoice Ninja alternative: Invoicerr vs Invoice Ninja',
-        description:
-            'Invoicerr vs Invoice Ninja: license, hosting, price, e-invoicing and features, with six strengths for each side. Every fact sourced and dated.',
-        name: 'Invoicerr vs Invoice Ninja',
-        breadcrumb: [{ name: 'Invoicerr vs Invoice Ninja', path: '/compare/invoice-ninja' }],
-        label: 'Invoicerr vs Invoice Ninja',
-        blurb: 'An open-source alternative, compared side by side.',
-        group: 'comparison',
     },
 ]
 

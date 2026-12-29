@@ -4,6 +4,9 @@
   hand-written rather than generated. The documentation site publishes its own sitemap at
   https://docs.invoicerr.app/sitemap.xml, since a sitemap only covers its own host.
 
+  Pages translated into several languages (src/i18n/pages/) are not listed here: the prerender step
+  adds them to the built copy, one URL per language file.
+
   The home page is listed in its fifteen languages, / for English and /<code>/ for the others;
   each page names the others in its own head (hreflang), which is where search engines read it.
 
@@ -139,11 +142,6 @@
   </url>
   <url>
     <loc>https://invoicerr.app/e-invoicing/peppol/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://invoicerr.app/compare/invoice-ninja/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

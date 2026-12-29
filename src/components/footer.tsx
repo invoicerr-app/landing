@@ -3,7 +3,7 @@ import { DeskObject } from '@/components/desk/objects'
 import type { HomeCopy } from '@/i18n/home/en'
 import { useHome } from '@/i18n/home/context'
 import { fmt } from '@/i18n/home/format'
-import { HOME_LANGUAGES, LANGUAGE_INFO, homePath } from '@/i18n/home/languages'
+import { HOME_LANGUAGES, type HomeLanguage, LANGUAGE_INFO, homePath } from '@/i18n/home/languages'
 import { analyticsEnabled } from '@/lib/analytics'
 import { hostedLoginOpen, links } from '@/lib/links'
 import { cn } from '@/lib/utils'
@@ -72,9 +72,11 @@ interface FooterProps {
     variant?: 'default' | 'desk'
     /** Rendered above the link columns: the home page puts its last call to action there. */
     children?: React.ReactNode
+    /** Where the language switcher leads: the home page unless the current page is translated too. */
+    languagePath?: (language: HomeLanguage) => string
 }
 
-export default function Footer({ variant = 'default', children }: FooterProps) {
+export default function Footer({ variant = 'default', children, languagePath = homePath }: FooterProps) {
     const { lang, copy } = useHome()
     const t = copy.footer
     const desk = variant === 'desk'
@@ -131,7 +133,7 @@ export default function Footer({ variant = 'default', children }: FooterProps) {
                         {HOME_LANGUAGES.map((code) => (
                             <li key={code}>
                                 <a
-                                    href={homePath(code)}
+                                    href={languagePath(code)}
                                     lang={LANGUAGE_INFO[code].tag}
                                     hrefLang={LANGUAGE_INFO[code].tag}
                                     dir={LANGUAGE_INFO[code].dir}

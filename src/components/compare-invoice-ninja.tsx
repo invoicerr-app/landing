@@ -1,15 +1,40 @@
-import { A, GuideHero, GuideSection, H3, List } from '@/components/guide-parts'
+import { A, GuideHero, GuideSection, H3 } from '@/components/guide-parts'
+import type { CompareInvoiceNinjaCopy } from '@/i18n/compare/invoice-ninja/type'
+import { useHome } from '@/i18n/home/context'
+import { rich } from '@/i18n/home/format'
+import { waitlistHref } from '@/lib/links'
 
-// Both sides get the same number of points and the same markup. Every statement about Invoice Ninja
-// comes from its website or repository: recheck them and the date in the intro before editing.
+// The layout, the links and the date, common to every language. The text is in
+// src/i18n/compare/invoice-ninja/. Both sides get the same number of points and the same markup.
+
+/** The day the facts about both products were last checked at their sources. */
+const CHECKED_ON = new Date(Date.UTC(2026, 11, 29))
 
 const INVOICERR = 'https://github.com/invoicerr-app/invoicerr'
-const WHAT_YOU_GET = `${INVOICERR}#what-you-get`
 const DOCS = 'https://docs.invoicerr.app/docs'
 const NINJA_REPO = 'https://github.com/invoiceninja/invoiceninja'
 const NINJA_PRICING = 'https://invoiceninja.com/pricing-plans/'
-const NINJA_FEATURES = 'https://invoiceninja.com/features/'
-const NINJA_EINVOICING = 'https://invoiceninja.com/e-invoicing/'
+
+const LINKS = {
+    license: `${INVOICERR}/blob/main/LICENSE`,
+    whatYouGet: `${INVOICERR}#what-you-get`,
+    releases: `${INVOICERR}/releases`,
+    issues: `${INVOICERR}/issues`,
+    payments: `${DOCS}/user-guide/billing/payment-methods/`,
+    bank: `${DOCS}/user-guide/billing/bank-reconciliation/`,
+    api: `${DOCS}/developer-guide/api-reference/`,
+    mcp: `${DOCS}/user-guide/ai-agents/`,
+    selfHostingBilling: `${DOCS}/user-guide/self-hosting-billing/`,
+    importDocs: `${DOCS}/user-guide/billing/migrating-from-another-tool/`,
+    docker: `${DOCS}/user-guide/docker-installation/`,
+    ninjaRepo: NINJA_REPO,
+    ninjaLicense: `${NINJA_REPO}/blob/v5-stable/LICENSE`,
+    ninjaReadme: `${NINJA_REPO}#readme`,
+    ninjaMcp: `${NINJA_REPO}/blob/v5-stable/MCP.md`,
+    ninjaPricing: NINJA_PRICING,
+    ninjaFeatures: 'https://invoiceninja.com/features/',
+    ninjaEinvoicing: 'https://invoiceninja.com/e-invoicing/',
+}
 
 /**
  * The guides' `Table` scrolls sideways on a phone, which would leave the second product off screen.
@@ -55,138 +80,69 @@ function ComparisonTable({ caption, columns, rows }: { caption: string; columns:
     )
 }
 
-function Strengths({ children }: { children: React.ReactNode }) {
-    return <ol className="ml-1 list-decimal space-y-2 pl-5 marker:text-muted-foreground">{children}</ol>
-}
+const ROWS = ['license', 'selfHostedPrice', 'hostedPlans', 'quotes', 'time', 'payments', 'apps', 'formats', 'peppol', 'bank', 'api', 'mcp'] as const
 
-function Point({ title, children }: { title: React.ReactNode; children?: React.ReactNode }) {
-    return (
-        <li>
-            <strong className="font-medium text-foreground">{title}</strong>
-            {children}
-        </li>
+/** `ms`/`ps` rather than the guides' `ml`/`pl`, so the markers follow the text in Arabic. */
+const LIST = 'ms-1 space-y-2 ps-5'
+
+export function CompareInvoiceNinja({ copy }: { copy: CompareInvoiceNinjaCopy }) {
+    const { lang, locale } = useHome()
+    // The home page's English formats as British; this page's English source is American.
+    const date = new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : locale, { dateStyle: 'long', timeZone: 'UTC' }).format(CHECKED_ON)
+
+    const tags: Record<string, (children: string) => React.ReactNode> = {
+        b: (children) => <strong className="font-medium text-foreground">{rich(children, tags)}</strong>,
+    }
+    for (const [name, href] of Object.entries({ ...LINKS, waitlist: waitlistHref(lang) })) {
+        tags[name] = (children) => <A href={href}>{children}</A>
+    }
+    const text = (template: string) => rich(template, tags, { date })
+
+    const bullets = (items: string[]) => (
+        <ul className={`${LIST} list-disc marker:text-muted-foreground/50`}>
+            {items.map((item) => (
+                <li key={item}>{text(item)}</li>
+            ))}
+        </ul>
     )
-}
+    const numbered = (items: string[]) => (
+        <ol className={`${LIST} list-decimal marker:text-muted-foreground`}>
+            {items.map((item) => (
+                <li key={item}>{text(item)}</li>
+            ))}
+        </ol>
+    )
 
-export function CompareInvoiceNinja() {
     return (
         <>
-            <GuideHero title="Invoicerr vs Invoice Ninja">
-                Looking for an Invoice Ninja alternative? Here is what each product does better. We make Invoicerr, so read this with that in mind. Every fact links to its source and was checked on December 29, 2026. We did not test Invoice Ninja ourselves: statements about it come from its website and repository.
-            </GuideHero>
+            <GuideHero title={copy.title}>{text(copy.intro)}</GuideHero>
 
-            <GuideSection title="The short answer">
-                <H3>Choose Invoice Ninja if</H3>
-                <List>
-                    <li>you want a hosted service you can sign up for today;</li>
-                    <li>you want native desktop and mobile apps;</li>
-                    <li>you need a payment gateway other than Stripe, PayPal or Mollie;</li>
-                    <li>you prefer a stable release with a large user community.</li>
-                </List>
-                <H3>Choose Invoicerr if</H3>
-                <List>
-                    <li>you want an OSI-approved open-source license (AGPL-3.0);</li>
-                    <li>you self-host and want every feature without buying a license;</li>
-                    <li>you handle purchasing too: purchase orders, goods receipts, received invoices;</li>
-                    <li>you are comfortable running a beta.</li>
-                </List>
+            <GuideSection title={copy.short.heading}>
+                <H3>{copy.short.ninjaHeading}</H3>
+                {bullets(copy.short.ninja)}
+                <H3>{copy.short.invoicerrHeading}</H3>
+                {bullets(copy.short.invoicerr)}
             </GuideSection>
 
-            <GuideSection title="Side by side">
+            <GuideSection title={copy.table.heading}>
                 <ComparisonTable
-                    caption="Side by side"
-                    columns={['Invoicerr 26.12 (beta)', 'Invoice Ninja 5']}
-                    rows={[
-                        [
-                            'License',
-                            <A href={`${INVOICERR}/blob/main/LICENSE`}>AGPL-3.0</A>,
-                            <>
-                                <A href={`${NINJA_REPO}/blob/v5-stable/LICENSE`}>Elastic License</A>, source-available
-                            </>,
-                        ],
-                        ['Self-hosted price', 'Free', <A href={`${NINJA_REPO}#readme`}>Free; $40 per year white-label license to remove Invoice Ninja branding</A>],
-                        [
-                            'Hosted plans',
-                            <>
-                                Not open yet (<A href="https://my.invoicerr.app">waiting list</A>)
-                            </>,
-                            <A href={NINJA_PRICING}>Free up to 5 clients; Pro $14/month or $140/year; Enterprise from $18/month</A>,
-                        ],
-                        ['Quotes with e-signature, recurring invoices, client portal', <A href={WHAT_YOU_GET}>Yes</A>, <A href={NINJA_FEATURES}>Yes</A>],
-                        ['Time tracking and expenses', <A href={WHAT_YOU_GET}>Yes</A>, <A href={NINJA_FEATURES}>Yes</A>],
-                        [
-                            'Online payments',
-                            <A href={`${DOCS}/user-guide/billing/payment-methods/`}>Stripe, PayPal, Mollie</A>,
-                            <A href={NINJA_FEATURES}>Stripe, PayPal, Square, GoCardless, Authorize.net, Mollie and more</A>,
-                        ],
-                        ['Apps', <A href={WHAT_YOU_GET}>Web, installable as a PWA</A>, <A href={NINJA_PRICING}>Web, macOS, Windows, Linux, iOS, Android</A>],
-                        [
-                            'E-invoice formats',
-                            <A href={WHAT_YOU_GET}>Factur-X, UBL, CII, XRechnung, Peppol BIS, FatturaPA, FA(3)</A>,
-                            <A href={NINJA_EINVOICING}>Peppol BIS (UBL), XRechnung, ZUGFeRD, Facturae, EN 16931; FatturaPA files (SdI delivery not live yet). Hosted: part of the Enterprise plan</A>,
-                        ],
-                        [
-                            'Peppol network',
-                            'Creates the files. Sending needs a third-party access point account and is only tested in a sandbox. Receiving over Peppol is not offered.',
-                            <A href={NINJA_EINVOICING}>Send and receive. Hosted: Enterprise plan, 250 credits included. Self-hosted: white-label license plus paid credits</A>,
-                        ],
-                        [
-                            'Bank transactions',
-                            <A href={`${DOCS}/user-guide/billing/bank-reconciliation/`}>CSV and OFX statement import with matching</A>,
-                            <A href={NINJA_PRICING}>Direct bank sync (hosted Enterprise plan)</A>,
-                        ],
-                        ['REST API', <A href={`${DOCS}/developer-guide/api-reference/`}>Yes</A>, <A href={NINJA_PRICING}>Yes (hosted: Pro and up)</A>],
-                        ['MCP server for AI assistants', <A href={`${DOCS}/user-guide/ai-agents/`}>Yes</A>, <A href={`${NINJA_REPO}/blob/v5-stable/MCP.md`}>Yes, opt-in</A>],
-                    ]}
+                    caption={copy.table.heading}
+                    columns={copy.table.columns}
+                    rows={ROWS.map((id) => [copy.table.rows[id].label, text(copy.table.rows[id].invoicerr), text(copy.table.rows[id].ninja)])}
                 />
             </GuideSection>
 
-            <GuideSection title="Where Invoice Ninja is stronger">
-                <Strengths>
-                    <Point title="Mature and widely used.">
-                        {' '}
-                        Stable releases, and <A href={NINJA_REPO}>about 10,800 GitHub stars</A> against about 740 for Invoicerr.
-                    </Point>
-                    <Point title="Hosted service available now">
-                        , with a <A href={NINJA_PRICING}>free plan for up to 5 clients</A>.
-                    </Point>
-                    <Point title={<A href={NINJA_PRICING}>Native apps</A>}> for macOS, Windows, Linux, iOS and Android.</Point>
-                    <Point title={<A href={NINJA_FEATURES}>Many more payment gateways</A>}>, including Square, GoCardless and Authorize.net.</Point>
-                    <Point title={<A href={NINJA_EINVOICING}>Peppol sending and receiving</A>}> in 37+ countries, on the hosted Enterprise plan (250 credits included) or self-hosted with a white-label license and paid credits.</Point>
-                    <Point title={<A href={NINJA_PRICING}>Connected to your other tools</A>}>: Zapier, Make and n8n (Pro and up), bank sync (Enterprise).</Point>
-                </Strengths>
-            </GuideSection>
+            <GuideSection title={copy.ninjaStronger.heading}>{numbered(copy.ninjaStronger.points)}</GuideSection>
 
-            <GuideSection title="Where Invoicerr is stronger">
-                <Strengths>
-                    <Point title={<A href={`${INVOICERR}/blob/main/LICENSE`}>AGPL-3.0</A>}>, an OSI-approved open-source license.</Point>
-                    <Point title={<A href={`${DOCS}/user-guide/self-hosting-billing/`}>No subscription or license fee when self-hosted</A>}>.</Point>
-                    <Point title={<A href={WHAT_YOU_GET}>Poland's FA(3) format</A>}> is built in. Invoice Ninja's <A href={NINJA_EINVOICING}>e-invoicing page</A> does not list it and says it covers Poland through Peppol, with no direct KSeF connection.</Point>
-                    <Point title={<A href={WHAT_YOU_GET}>Purchasing in the same place</A>}>: purchase orders, goods receipts, and received invoices read by OCR for you to approve.</Point>
-                    <Point title={<A href={WHAT_YOU_GET}>Archiving and backups</A>}>: a legal archive per issued document with the country's retention period, and encrypted scheduled backups.</Point>
-                    <Point title={<A href={WHAT_YOU_GET}>Single sign-on and several companies</A>}>: OpenID Connect, roles and multi-company on your own server.</Point>
-                </Strengths>
-            </GuideSection>
+            <GuideSection title={copy.invoicerrStronger.heading}>{numbered(copy.invoicerrStronger.points)}</GuideSection>
 
-            <GuideSection title="What to know before you switch">
-                <List>
-                    <li>
-                        Invoicerr 26.12 is a beta. The release marked "Latest" on GitHub is still the old 1.x line, so pick the newest 26.12 version on the <A href={`${INVOICERR}/releases`}>releases page</A>.
-                    </li>
-                    <li>
-                        There is no one-click import from Invoice Ninja. You can <A href={`${DOCS}/user-guide/billing/migrating-from-another-tool/`}>import past invoices from CSV, Factur-X, UBL or CII files and continue your numbering</A>.
-                    </li>
-                    <li>The client portal and the signature page show a small "Powered by Invoicerr" line, and there is no setting to remove it.</li>
-                </List>
-                <p>
-                    <A href={`${DOCS}/user-guide/docker-installation/`}>Self-host Invoicerr with Docker</A> · <A href="https://my.invoicerr.app">Join the cloud waiting list</A>
-                </p>
+            <GuideSection title={copy.switching.heading}>
+                {bullets(copy.switching.points)}
+                <p>{text(copy.switching.cta)}</p>
             </GuideSection>
 
             <div className="mx-auto max-w-3xl px-5 pb-12">
-                <p className="border-t border-border pt-6 text-sm leading-relaxed text-muted-foreground">
-                    Invoice Ninja is a trademark of its owner. Invoicerr is not affiliated with it. Something wrong or out of date? <A href={`${INVOICERR}/issues`}>Tell us on GitHub</A>.
-                </p>
+                <p className="border-t border-border pt-6 text-sm leading-relaxed text-muted-foreground">{text(copy.trademark)}</p>
             </div>
         </>
     )
