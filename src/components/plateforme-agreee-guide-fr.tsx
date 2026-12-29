@@ -20,7 +20,7 @@ export function PlateformeAgreeeGuideFr() {
                 recevoir ses factures électroniques par une plateforme agréée. Cette page explique ce
                 qu'est une telle plateforme selon les textes en vigueur, comment vérifier qu'elle est bien
                 immatriculée, ce que change le fait de s'y raccorder, et comment en changer. Aucune
-                plateforme ni aucun éditeur n'y est cité ni comparé.
+                plateforme ni aucun éditeur n'y est comparé.
             </GuideHero>
 
             <GuideSection icon={Landmark} title="Ce qu'est une plateforme agréée">
@@ -315,16 +315,22 @@ export function PlateformeAgreeeGuideFr() {
             <Closing
                 icon={Landmark}
                 title="Une façon d'y répondre"
-                cta="Utiliser Invoicerr dès maintenant"
+                cta="Rejoindre la liste d'attente"
                 selfHost="ou l'héberger vous-même, gratuitement"
+                paragraphs
             >
-                Invoicerr est l'une des façons de s'y préparer : un logiciel de facturation open source,
-                qui construit la facture au format Factur-X et la transmet par l'une des plateformes
-                agréées auxquelles il est déjà raccordé : SUPER PDP, Iopole, Billit ou Invopop, et Chorus
-                Pro pour le secteur public. Invoicerr n'est pas lui-même une plateforme agréée : c'est une
-                solution compatible au sens de la DGFiP. Ce n'est pas la seule façon de faire, et ce paragraphe ne cherche pas à vous
-                convaincre du contraire : les questions ci-dessus valent pour n'importe quel outil, y
-                compris celui-ci.
+                <p>
+                    Invoicerr est l'une des façons de s'y préparer : un logiciel de facturation open source. Invoicerr n'est pas une plateforme agréée. Il se connecte à la vôtre : vous ouvrez votre propre compte auprès d'elle, à ses conditions et à ses tarifs.
+                </p>
+                <p>
+                    En bêta, Invoicerr envoie et reçoit vos factures électroniques par votre compte SUPER PDP et suit leurs statuts. Ce raccordement est testé en bac à sable, pas encore en production. En bêta, Invoicerr peut aussi déposer vos factures chez Iopole, avec votre compte (testé en bac à sable). La réception et le suivi des statuts se font chez Iopole.
+                </p>
+                <p>
+                    La dernière version stable, 1.4.5c, ne contient aucun raccordement : il faut installer une préversion 26.12.0. Si vous hébergez Invoicerr vous-même, votre serveur doit sortir sur Internet avec une adresse de l'Union européenne pour joindre SUPER PDP.
+                </p>
+                <p>
+                    Ce n'est pas la seule façon de faire, et ce texte ne cherche pas à vous convaincre du contraire : les questions ci-dessus valent pour n'importe quel outil, y compris celui-ci.
+                </p>
             </Closing>
 
             <Sources

@@ -87,7 +87,7 @@ export const CONTENT_PAGES: ContentPage[] = [
         lang: 'fr',
         title: 'Facturation électronique en France : guide complet · Invoicerr',
         description:
-            "Qui est concerné, à partir de quand selon la taille de l'entreprise, ce qui change avec le PDP et les formats acceptés. Sources officielles citées et liées, sans comparatif produit.",
+            "Qui est concerné, à partir de quand selon la taille de l'entreprise, ce qui change avec les plateformes agréées et les formats acceptés. Sources officielles citées et liées, sans comparatif produit.",
         name: 'Facturation électronique en France : guide complet',
         breadcrumb: [{ name: 'Facturation électronique', path: '/facturation-electronique' }],
         label: 'Facturation électronique en France',
