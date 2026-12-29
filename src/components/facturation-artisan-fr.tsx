@@ -98,12 +98,13 @@ export function FacturationArtisanFr() {
                     partir du 1er septembre 2027, franchise en base comprise.
                 </p>
                 <p>
-                    Invoicerr n'est pas une plateforme agréée. Vous ouvrez un compte chez l'une des
-                    plateformes auxquelles il se raccorde et vous saisissez vos identifiants dans les
-                    réglages. La facture destinée à un professionnel français part alors par cette plateforme
-                    quand vous la validez. Les factures d'acompte et de solde partent aussi par la
-                    plateforme, mais Invoicerr ne les identifie pas encore comme telles dans le fichier
-                    transmis.
+                    Invoicerr n'est pas une plateforme agréée. Vous ouvrez votre propre compte chez SUPER PDP
+                    ou Iopole, à leurs conditions et à leurs tarifs, et vous saisissez vos identifiants dans
+                    les réglages. Ces raccordements sont en bêta, testés en bac à sable, pas encore en
+                    production. Avec Iopole, la réception et le suivi des statuts se font chez Iopole. La
+                    facture destinée à un professionnel français part alors par cette plateforme quand vous la
+                    validez. Les factures d'acompte et de solde partent aussi par la plateforme, mais
+                    Invoicerr ne les identifie pas encore comme telles dans le fichier transmis.
                 </p>
                 <p>
                     Déclarez aussi la taille de votre entreprise et votre éventuelle appartenance à un groupe
