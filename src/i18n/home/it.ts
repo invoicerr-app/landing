@@ -77,7 +77,7 @@ const copy: HomeCopy = {
         tablist: 'Paese',
         shipping: "Oggi sono inclusi cinque paesi. Un nuovo paese aggiunge i suoi file di dati con la stessa struttura e l'app li legge.",
         platformsTitle: 'Già collegato alle piattaforme accreditate in Francia',
-        platformsBody: "Quattro piattaforme accreditate e Chorus Pro in Francia, lo SdI in Italia e KSeF in Polonia. Il canale si sceglie nelle impostazioni dell'azienda.",
+        platformsBody: "In beta: SUPER PDP e Iopole, con il tuo account, e Chorus Pro in Francia; KSeF in Polonia; lo SdI in Italia (invio non ancora testato). Il canale si sceglie nelle impostazioni dell'azienda.",
         platformsNote: 'Invoicerr è un software di fatturazione, non una piattaforma accreditata: crea la fattura, la piattaforma la consegna.',
         sheetTitle: 'Impostazioni azienda',
         sheetAsks: "Cosa chiede l'app a un'azienda in {country}",
@@ -93,7 +93,7 @@ const copy: HomeCopy = {
         email: 'E-mail',
         hints: { siren: '9 o 14 cifre', ustid: 'DE + 9 cifre' },
         channels: {
-            FR: 'Piattaforma accreditata, obbligatoria da settembre 2026: SUPER PDP, Iopole, Billit o Invopop. Chorus Pro per la pubblica amministrazione.',
+            FR: 'In beta: SUPER PDP o Iopole, piattaforme accreditate, con il tuo account; Chorus Pro per la pubblica amministrazione.',
             DE: "PDF con l'XML della fattura elettronica allegato.",
             IT: 'Validazione nazionale, tramite posta elettronica certificata (PEC).',
             PL: "Validazione nazionale: l'amministrazione fiscale restituisce il numero della fattura.",
@@ -132,7 +132,7 @@ const copy: HomeCopy = {
         features: {
             clearance: {
                 title: 'Passa il controllo del fisco',
-                body: "Dove un paese ha una piattaforma nazionale, Invoicerr la usa per inviare la fattura e ne segue l'esito. Il canale per ogni paese si sceglie una volta sola, nelle impostazioni dell'azienda.",
+                body: "In beta, dove un paese ha una piattaforma nazionale, Invoicerr la usa per inviare la fattura e ne segue l'esito. Il canale per ogni paese si sceglie una volta sola, nelle impostazioni dell'azienda.",
             },
             time: {
                 title: 'Le ore diventano righe di fattura',

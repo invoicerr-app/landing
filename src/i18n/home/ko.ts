@@ -77,7 +77,7 @@ const copy: HomeCopy = {
         tablist: '국가',
         shipping: '현재 5개국을 지원합니다. 새 국가는 같은 형식의 데이터 파일을 추가하면 앱이 이를 읽어 들입니다.',
         platformsTitle: '프랑스 승인 플랫폼과 이미 연동',
-        platformsBody: '프랑스의 승인 플랫폼 4곳과 Chorus Pro, 이탈리아의 SdI, 폴란드의 KSeF와 연동됩니다. 전송 채널은 회사 설정에서 선택합니다.',
+        platformsBody: '베타: 프랑스에서는 SUPER PDP와 Iopole(본인 계정 사용) 및 Chorus Pro, 폴란드에서는 KSeF, 이탈리아에서는 SdI(전송은 아직 테스트 전)를 지원합니다. 전송 채널은 회사 설정에서 선택합니다.',
         platformsNote: 'Invoicerr는 청구서 소프트웨어이며 승인 플랫폼 자체는 아닙니다. 청구서는 Invoicerr가 만들고 전달은 플랫폼이 맡습니다.',
         sheetTitle: '회사 설정',
         sheetAsks: '{country} 회사에 앱이 요구하는 정보',
@@ -93,7 +93,7 @@ const copy: HomeCopy = {
         email: '이메일',
         hints: { siren: '숫자 9자리 또는 14자리', ustid: 'DE + 숫자 9자리' },
         channels: {
-            FR: '승인 플랫폼, 2026년 9월부터 의무: SUPER PDP, Iopole, Billit 또는 Invopop. 공공기관 거래는 Chorus Pro.',
+            FR: '베타: 승인 플랫폼인 SUPER PDP 또는 Iopole(본인 계정 사용). 공공기관 거래는 Chorus Pro.',
             DE: '전자 청구서 XML이 첨부된 PDF.',
             IT: '국가 플랫폼 사전 승인, 공인 전자우편(PEC)으로 전송.',
             PL: '국가 플랫폼 사전 승인: 세무 당국이 청구서 번호를 회신합니다.',
@@ -132,7 +132,7 @@ const copy: HomeCopy = {
         features: {
             clearance: {
                 title: '세무 당국 승인까지 처리',
-                body: '국가 플랫폼을 운영하는 나라에서는 Invoicerr가 그 플랫폼으로 청구서를 보내고 응답을 추적합니다. 국가별 전송 채널은 회사 설정에서 한 번만 선택하면 됩니다.',
+                body: '베타 기능으로, 국가 플랫폼을 운영하는 나라에서는 Invoicerr가 그 플랫폼으로 청구서를 보내고 응답을 추적합니다. 국가별 전송 채널은 회사 설정에서 한 번만 선택하면 됩니다.',
             },
             time: {
                 title: '작업 시간이 청구 항목으로',

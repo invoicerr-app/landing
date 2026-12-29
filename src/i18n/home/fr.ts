@@ -77,7 +77,7 @@ const copy: HomeCopy = {
         tablist: 'Pays',
         shipping: "Cinq pays sont disponibles aujourd'hui. Un nouveau pays s'ajoute avec ses fichiers de données au même format, que l'application lit.",
         platformsTitle: 'Déjà connecté aux plateformes agréées françaises',
-        platformsBody: 'Quatre plateformes agréées et Chorus Pro en France, le SdI en Italie et KSeF en Pologne. Vous choisissez le canal dans les paramètres de votre entreprise.',
+        platformsBody: 'En bêta : SUPER PDP et Iopole, avec votre propre compte, et Chorus Pro en France ; KSeF en Pologne ; le SdI en Italie (envoi pas encore testé). Vous choisissez le canal dans les paramètres de votre entreprise.',
         platformsNote: "Invoicerr est un logiciel de facturation, pas une plateforme agréée : il produit la facture, la plateforme l'achemine.",
         sheetTitle: "Paramètres de l'entreprise",
         sheetAsks: "Ce que l'application demande à une entreprise ({country})",
@@ -93,7 +93,7 @@ const copy: HomeCopy = {
         email: 'E-mail',
         hints: { siren: '9 ou 14 chiffres', ustid: 'DE + 9 chiffres' },
         channels: {
-            FR: 'Plateforme agréée, obligatoire depuis septembre 2026 : SUPER PDP, Iopole, Billit ou Invopop. Chorus Pro pour les acheteurs publics.',
+            FR: 'En bêta : SUPER PDP ou Iopole, plateformes agréées, avec votre propre compte ; Chorus Pro pour les acheteurs publics.',
             DE: 'PDF avec le XML de la facture électronique en pièce jointe.',
             IT: "Validation préalable par l'administration, via e-mail certifié (PEC).",
             PL: "Validation préalable : l'administration fiscale renvoie le numéro de la facture.",
@@ -132,7 +132,7 @@ const copy: HomeCopy = {
         features: {
             clearance: {
                 title: "La facture passe par l'administration fiscale",
-                body: "Là où un pays exploite une plateforme nationale, Invoicerr y transmet la facture et suit la réponse. Le canal de chaque pays se choisit une fois, dans les paramètres de l'entreprise.",
+                body: "En bêta, là où un pays exploite une plateforme nationale, Invoicerr y transmet la facture et suit la réponse. Le canal de chaque pays se choisit une fois, dans les paramètres de l'entreprise.",
             },
             time: {
                 title: 'Les heures deviennent des lignes de facture',

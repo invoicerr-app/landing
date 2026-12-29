@@ -77,7 +77,7 @@ const copy: HomeCopy = {
         tablist: '国家',
         shipping: '目前已支持五个国家。新增国家只需按相同结构添加数据文件，应用即可读取。',
         platformsTitle: '已对接法国的认证平台',
-        platformsBody: '法国的四家认证平台和 Chorus Pro、意大利的 SdI 以及波兰的 KSeF。您可以在公司设置中选择传送渠道。',
+        platformsBody: '测试版支持：法国的 SUPER PDP 和 Iopole（使用您自己的账户）以及 Chorus Pro；波兰的 KSeF；意大利的 SdI（发送功能尚未测试）。您可以在公司设置中选择传送渠道。',
         platformsNote: 'Invoicerr 是开票软件，本身并不是认证平台：它负责生成发票，由平台负责送达。',
         sheetTitle: '公司设置',
         sheetAsks: '{country}的公司需要填写的内容',
@@ -93,7 +93,7 @@ const copy: HomeCopy = {
         email: '电子邮件',
         hints: { siren: '9 位或 14 位数字', ustid: 'DE + 9 位数字' },
         channels: {
-            FR: '认证平台，自 2026 年 9 月起强制使用：SUPER PDP、Iopole、Billit 或 Invopop。公共采购方使用 Chorus Pro。',
+            FR: '测试版：认证平台 SUPER PDP 或 Iopole（使用您自己的账户）；公共采购方使用 Chorus Pro。',
             DE: '附带电子发票 XML 的 PDF。',
             IT: '由国家平台核验，通过认证电子邮件（PEC）提交。',
             PL: '国家平台核验：由税务机关返回发票编号。',
@@ -132,7 +132,7 @@ const copy: HomeCopy = {
         features: {
             clearance: {
                 title: '直通税务机关',
-                body: '在设有国家平台的国家，Invoicerr 会通过该平台发送发票并跟踪处理结果。每个国家的传送渠道只需在公司设置中选择一次。',
+                body: '测试版功能：在设有国家平台的国家，Invoicerr 会通过该平台发送发票并跟踪处理结果。每个国家的传送渠道只需在公司设置中选择一次。',
             },
             time: {
                 title: '工时直接变成发票明细',

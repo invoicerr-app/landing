@@ -238,9 +238,9 @@ export function EInvoicingMandatesEu() {
                 selfHost="or host it yourself, for free"
             >
                 Invoicerr is one way to meet these five sets of rules: open-source invoicing software that
-                builds Factur-X, XRechnung, ZUGFeRD, FatturaPA, FA(3), UBL and CII invoices, and sends them
-                through a French approved platform (SUPER PDP, Iopole, Billit or Invopop), Chorus Pro, the
-                SdI over certified e-mail, KSeF or Peppol. It is not the
+                builds Factur-X, XRechnung, ZUGFeRD, FatturaPA, FA(3), UBL and CII invoices, and, in beta,
+                sends them through a French approved platform (SUPER PDP or Iopole, with your own account),
+                Chorus Pro, the SdI over certified e-mail (sending not yet tested), KSeF or Peppol. It is not the
                 only way, and this paragraph does not try to convince you otherwise: the questions each
                 country guide asks apply to any tool, this one included.
             </Closing>

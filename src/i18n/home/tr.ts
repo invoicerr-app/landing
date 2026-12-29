@@ -77,7 +77,7 @@ const copy: HomeCopy = {
         tablist: "Ülke",
         shipping: "Bugün beş ülke hazır. Yeni bir ülke, veri dosyalarını aynı yapıda ekler ve uygulama bunları okur.",
         platformsTitle: "Fransa'nın onaylı platformlarına zaten bağlı",
-        platformsBody: "Fransa'da dört onaylı platform ve Chorus Pro, İtalya'da SdI, Polonya'da KSeF desteklenir. Kanalı şirket ayarlarınızdan seçersiniz.",
+        platformsBody: "Beta sürümünde: Fransa'da SUPER PDP ve Iopole (kendi hesabınızla) ile Chorus Pro; Polonya'da KSeF; İtalya'da SdI (gönderim henüz test edilmedi). Kanalı şirket ayarlarınızdan seçersiniz.",
         platformsNote: "Invoicerr bir fatura yazılımıdır ve onaylı platform değildir. Faturayı Invoicerr oluşturur, platform iletir.",
         sheetTitle: "Şirket ayarları",
         sheetAsks: "{country} için uygulamanın bir şirketten istedikleri",
@@ -93,7 +93,7 @@ const copy: HomeCopy = {
         email: "E-posta",
         hints: { siren: "9 veya 14 hane", ustid: "DE + 9 hane" },
         channels: {
-            FR: "Eylül 2026'dan beri zorunlu onaylı platform: SUPER PDP, Iopole, Billit veya Invopop. Kamu alıcıları için Chorus Pro.",
+            FR: "Beta sürümünde: onaylı platformlar SUPER PDP veya Iopole, kendi hesabınızla; kamu alıcıları için Chorus Pro.",
             DE: "E-fatura XML'i eklenmiş PDF.",
             IT: "Ulusal merkezi onay sistemine kayıtlı elektronik posta (PEC) ile ulaşılır.",
             PL: "Ulusal merkezi onay sisteminde vergi dairesi fatura numarasını geri gönderir.",
@@ -132,7 +132,7 @@ const copy: HomeCopy = {
         features: {
             clearance: {
                 title: "Vergi dairesinden onayı alır",
-                body: "Bir ülkede ulusal bir platform varsa Invoicerr faturayı bu platform üzerinden gönderir ve yanıtı takip eder. Her ülke için kanal, şirket ayarlarında bir kez seçilir.",
+                body: "Beta sürümünde, bir ülkede ulusal bir platform varsa Invoicerr faturayı bu platform üzerinden gönderir ve yanıtı takip eder. Her ülke için kanal, şirket ayarlarında bir kez seçilir.",
             },
             time: {
                 title: "Saatler fatura kalemine dönüşür",

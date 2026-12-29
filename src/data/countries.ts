@@ -24,7 +24,7 @@ export const countries: CountryFacts[] = [
         ],
         vatRates: [20, 10, 5.5, 2.1, 0],
         format: 'Factur-X',
-        channel: { name: 'PDP', detail: 'Approved platform, mandatory since September 2026: SUPER PDP, Iopole, Billit or Invopop. Chorus Pro for public buyers.' },
+        channel: { name: 'PDP', detail: 'In beta: SUPER PDP or Iopole, approved platforms, with your own account; Chorus Pro for public buyers.' },
         retention: { years: 10, source: 'C. com. art. L123-22' },
     },
     {

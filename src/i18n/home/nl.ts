@@ -77,7 +77,7 @@ const copy: HomeCopy = {
         tablist: "Land",
         shipping: "Vijf landen zijn vandaag beschikbaar. Een nieuw land voegt zijn gegevensbestanden in dezelfde vorm toe, en de app leest ze in.",
         platformsTitle: "Al gekoppeld aan de erkende platforms in Frankrijk",
-        platformsBody: "Vier erkende platforms en Chorus Pro in Frankrijk, de SdI in Italië en KSeF in Polen. Je kiest het kanaal in je bedrijfsinstellingen.",
+        platformsBody: "In bèta: SUPER PDP en Iopole, met je eigen account, en Chorus Pro in Frankrijk; KSeF in Polen; de SdI in Italië (verzenden nog niet getest). Je kiest het kanaal in je bedrijfsinstellingen.",
         platformsNote: "Invoicerr is facturatiesoftware, geen erkend platform: het maakt de factuur op, het platform levert hem af.",
         sheetTitle: "Bedrijfsinstellingen",
         sheetAsks: "Wat de app vraagt aan een bedrijf in {country}",
@@ -93,7 +93,7 @@ const copy: HomeCopy = {
         email: "E-mail",
         hints: { siren: "9 of 14 cijfers", ustid: "DE + 9 cijfers" },
         channels: {
-            FR: "Erkend platform, verplicht sinds september 2026: SUPER PDP, Iopole, Billit of Invopop. Chorus Pro voor overheidsafnemers.",
+            FR: "In bèta: SUPER PDP of Iopole, erkende platforms, met je eigen account; Chorus Pro voor overheidsafnemers.",
             DE: "Pdf met de XML van de e-factuur als bijlage.",
             IT: "Nationaal clearanceplatform, bereikt via gecertificeerde e-mail (PEC).",
             PL: "Nationaal clearanceplatform: de belastingdienst geeft het factuurnummer terug.",
@@ -132,7 +132,7 @@ const copy: HomeCopy = {
         features: {
             clearance: {
                 title: "Rechtstreeks naar de belastingdienst",
-                body: "Waar een land een nationaal platform heeft, verstuurt Invoicerr de factuur daarlangs en volgt het antwoord. Het kanaal per land kies je één keer, in de bedrijfsinstellingen.",
+                body: "In bèta: waar een land een nationaal platform heeft, verstuurt Invoicerr de factuur daarlangs en volgt het antwoord. Het kanaal per land kies je één keer, in de bedrijfsinstellingen.",
             },
             time: {
                 title: "Uren worden factuurregels",
