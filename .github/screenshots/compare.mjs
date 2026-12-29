@@ -11,19 +11,27 @@ const url = 'http://localhost:4173/compare/invoice-ninja/'
 const arabic = existsSync('dist/ar/compare/invoice-ninja/index.html')
 const rtlUrl = arabic ? 'http://localhost:4173/ar/compare/invoice-ninja/' : url
 const out = 'screenshots'
-const viewports = {
-    desktop: { width: 1280, height: 800 },
-    mobile: { width: 390, height: 844, deviceScaleFactor: 2, isMobile: true, hasTouch: true },
-    narrow: { width: 320, height: 640, deviceScaleFactor: 2, isMobile: true, hasTouch: true },
-    'rtl-desktop': { width: 1280, height: 800 },
-    'rtl-mobile': { width: 390, height: 844, deviceScaleFactor: 2, isMobile: true, hasTouch: true },
+const desktop = { width: 1280, height: 800 }
+const mobile = { width: 390, height: 844, deviceScaleFactor: 2, isMobile: true, hasTouch: true }
+const narrow = { width: 320, height: 640, deviceScaleFactor: 2, isMobile: true, hasTouch: true }
+const french = 'http://localhost:4173/fr/compare/invoice-ninja/'
+const shots = {
+    desktop: { url, viewport: desktop },
+    mobile: { url, viewport: mobile },
+    narrow: { url, viewport: narrow },
+    'fr-desktop': { url: french, viewport: desktop },
+    'fr-mobile': { url: french, viewport: mobile },
+    'fr-narrow': { url: french, viewport: narrow },
+    'rtl-desktop': { url: rtlUrl, viewport: desktop, mirror: !arabic },
+    'rtl-mobile': { url: rtlUrl, viewport: mobile, mirror: !arabic },
 }
 
 await mkdir(out, { recursive: true })
 console.log('sitemap:', readFileSync('dist/sitemap.xml', 'utf8').match(/[^<>]*\/compare\/[^<>]*/g).join(' '))
 const browser = await puppeteer.launch({ executablePath: process.env.CHROME_PATH, args: ['--no-sandbox'] })
 try {
-    for (const [name, viewport] of Object.entries(viewports)) {
+    for (const [name, shot] of Object.entries(shots)) {
+        const { viewport } = shot
         const page = await browser.newPage()
         const errors = []
         page.on('pageerror', (error) => errors.push(error.message))
@@ -31,9 +39,8 @@ try {
         await page.setViewport(viewport)
         // Sections fade in on scroll; reduced motion shows them all at once.
         await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }])
-        const rtl = name.startsWith('rtl-')
-        await page.goto(rtl ? rtlUrl : url, { waitUntil: 'networkidle0' })
-        if (rtl && !arabic) await page.evaluate(() => (document.documentElement.dir = 'rtl'))
+        await page.goto(shot.url, { waitUntil: 'networkidle0' })
+        if (shot.mirror) await page.evaluate(() => (document.documentElement.dir = 'rtl'))
         await page.evaluate(() => document.fonts.ready)
 
         const size = await page.evaluate(() => {
