@@ -10,6 +10,7 @@ const out = 'screenshots'
 const viewports = {
     desktop: { width: 1280, height: 800 },
     mobile: { width: 390, height: 844, deviceScaleFactor: 2, isMobile: true, hasTouch: true },
+    narrow: { width: 320, height: 640, deviceScaleFactor: 2, isMobile: true, hasTouch: true },
 }
 
 await mkdir(out, { recursive: true })
@@ -39,17 +40,14 @@ try {
         console.log(name, JSON.stringify(size), 'errors:', JSON.stringify(errors))
         await page.screenshot({ path: `${out}/${name}-full.png`, fullPage: true })
 
+        // Both products have to be readable without scrolling the table sideways.
+        if (size.tableWidth > size.tableVisible) {
+            throw new Error(`${name}: the table scrolls sideways`)
+        }
+
         // A layout wider than the screen widens the mobile viewport, so both are checked.
         if (size.innerWidth !== viewport.width || size.pageWidth > viewport.width) {
             throw new Error(`${name}: the page is wider than ${viewport.width}px`)
-        }
-
-        if (name === 'mobile') {
-            // The fixed header would be painted across the middle of an element taller than the screen.
-            await page.addStyleTag({ content: 'header { visibility: hidden }' })
-            const table = await page.$('main div:has(> table)')
-            await table.evaluate((element) => (element.scrollLeft = element.scrollWidth))
-            await table.screenshot({ path: `${out}/mobile-table-scrolled.png` })
         }
         await page.close()
     }

@@ -1,4 +1,4 @@
-import { A, GuideHero, GuideSection, H3, List, Table } from '@/components/guide-parts'
+import { A, GuideHero, GuideSection, H3, List } from '@/components/guide-parts'
 
 // Both sides get the same number of points and the same markup. Every statement about Invoice Ninja
 // comes from its website or repository: recheck them and the date in the intro before editing.
@@ -10,6 +10,50 @@ const NINJA_REPO = 'https://github.com/invoiceninja/invoiceninja'
 const NINJA_PRICING = 'https://invoiceninja.com/pricing-plans/'
 const NINJA_FEATURES = 'https://invoiceninja.com/features/'
 const NINJA_EINVOICING = 'https://invoiceninja.com/e-invoicing/'
+
+/**
+ * The guides' `Table` scrolls sideways on a phone, which would leave the second product off screen.
+ * Below `sm` each row stacks here instead: the row label, then both values under their product name.
+ * The roles keep the table semantics that browsers drop once the display changes.
+ */
+function ComparisonTable({ caption, columns, rows }: { caption: string; columns: [string, string]; rows: [string, React.ReactNode, React.ReactNode][] }) {
+    return (
+        <div className="rounded-2xl border border-border sm:overflow-x-auto">
+            <table role="table" className="w-full border-collapse text-start text-sm max-sm:block sm:min-w-[560px]">
+                <caption className="sr-only">{caption}</caption>
+                <thead role="rowgroup" className="max-sm:sr-only">
+                    <tr role="row" className="border-b border-border bg-muted/50">
+                        <td role="cell" className="px-4 py-3 sm:px-6" />
+                        {columns.map((column) => (
+                            <th key={column} role="columnheader" scope="col" className="px-4 py-3 text-start font-medium text-foreground sm:px-6">
+                                {column}
+                            </th>
+                        ))}
+                    </tr>
+                </thead>
+                <tbody role="rowgroup" className="divide-y divide-border max-sm:block">
+                    {rows.map(([label, ...values]) => (
+                        <tr key={label} role="row" className="max-sm:grid max-sm:grid-cols-2 max-sm:gap-x-4 max-sm:p-4">
+                            <th role="rowheader" scope="row" className="text-start align-top font-medium text-foreground max-sm:col-span-2 sm:px-6 sm:py-4">
+                                {label}
+                            </th>
+                            {values.map((value, index) => (
+                                <td
+                                    key={columns[index]}
+                                    role="cell"
+                                    data-column={columns[index]}
+                                    className="align-top leading-relaxed text-muted-foreground max-sm:mt-3 max-sm:before:mb-1 max-sm:before:block max-sm:before:text-xs max-sm:before:font-medium max-sm:before:text-foreground max-sm:before:content-[attr(data-column)] sm:px-6 sm:py-4"
+                                >
+                                    {value}
+                                </td>
+                            ))}
+                        </tr>
+                    ))}
+                </tbody>
+            </table>
+        </div>
+    )
+}
 
 function Strengths({ children }: { children: React.ReactNode }) {
     return <ol className="ml-1 list-decimal space-y-2 pl-5 marker:text-muted-foreground">{children}</ol>
@@ -49,9 +93,9 @@ export function CompareInvoiceNinja() {
             </GuideSection>
 
             <GuideSection title="Side by side">
-                <Table
+                <ComparisonTable
                     caption="Side by side"
-                    head={['', 'Invoicerr 26.12 (beta)', 'Invoice Ninja 5']}
+                    columns={['Invoicerr 26.12 (beta)', 'Invoice Ninja 5']}
                     rows={[
                         [
                             'License',
