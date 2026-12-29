@@ -136,6 +136,7 @@ const copy: CompareInvoiceNinjaCopy = {
         ],
         cta: '{docker}Self-host Invoicerr with Docker{/docker} · {waitlist}Join the cloud waiting list{/waitlist}',
     },
+    trademark: 'Invoice Ninja is a trademark of its owner. Invoicerr is not affiliated with it. Something wrong or out of date? {issues}Tell us on GitHub{/issues}.',
 }
 
 export default copy
