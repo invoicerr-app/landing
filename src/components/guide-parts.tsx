@@ -123,6 +123,7 @@ export function Closing({
     paragraphs?: boolean
 }) {
     const Body = paragraphs ? 'div' : 'p'
+    const bodySpacing = paragraphs ? ' space-y-4' : ''
     return (
         <section className="mx-auto max-w-3xl px-5 py-12">
             <Reveal className="relative overflow-hidden rounded-3xl border border-border bg-card px-6 py-12 sm:px-10 sm:py-14">
@@ -131,7 +132,7 @@ export function Closing({
                         <Icon className="size-5 shrink-0 text-primary" aria-hidden="true" />
                         {title}
                     </h2>
-                    <Body className="mt-4 max-w-2xl space-y-4 text-base leading-relaxed text-muted-foreground">{children}</Body>
+                    <Body className={`mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground${bodySpacing}`}>{children}</Body>
                     <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
                         <Button size="lg" asChild className="h-11 px-6 text-base active:scale-[0.98]">
                             <a href={links.app}>
