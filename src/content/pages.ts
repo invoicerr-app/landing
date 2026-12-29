@@ -27,6 +27,8 @@ export interface ContentPage {
     /** One line under that link text, same language as the label. */
     blurb: string
     group: 'country' | 'europe' | 'topic'
+    /** Paths of the pages whose guide links leave this one out, for a page whose content has to stay put. */
+    notLinkedFrom?: string[]
 }
 
 export const CONTENT_PAGES: ContentPage[] = [
@@ -170,6 +172,20 @@ export const CONTENT_PAGES: ContentPage[] = [
         label: 'XRechnung oder ZUGFeRD?',
         blurb: 'Welches Format an welchen Empfänger, über welchen Weg.',
         group: 'topic',
+    },
+    {
+        path: '/facturation-artisan',
+        lang: 'fr',
+        title: 'Devis et facture pour artisan, auto-hébergé · Invoicerr',
+        description:
+            "Devis signé en ligne, acompte, solde et TVA : un logiciel libre de facturation que l'artisan installe sur son serveur. Ce qu'il fait, et ses limites.",
+        name: 'Facturation auto-hébergée pour artisans',
+        breadcrumb: [{ name: 'Facturation pour artisans', path: '/facturation-artisan' }],
+        label: 'Facturation pour artisans',
+        blurb: 'Du devis signé à la facture payée, sur votre serveur.',
+        group: 'topic',
+        // Retitled on 2026-12-27 and measured on 2027-01-27: drop this line after the measurement.
+        notLinkedFrom: ['/europe/e-invoicing-mandates'],
     },
 ]
 

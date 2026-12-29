@@ -14,6 +14,7 @@ import { Route as KsefRouteImport } from './routes/ksef'
 import { Route as FaturacaoEletronicaRouteImport } from './routes/faturacao-eletronica'
 import { Route as FatturazioneElettronicaRouteImport } from './routes/fatturazione-elettronica'
 import { Route as FacturationElectroniqueRouteImport } from './routes/facturation-electronique'
+import { Route as FacturationArtisanRouteImport } from './routes/facturation-artisan'
 import { Route as ERechnungRouteImport } from './routes/e-rechnung'
 import { Route as LangRouteImport } from './routes/$lang'
 import { Route as IndexRouteImport } from './routes/index'
@@ -48,6 +49,11 @@ const FaturacaoEletronicaRoute = FaturacaoEletronicaRouteImport.update({
 const FatturazioneElettronicaRoute = FatturazioneElettronicaRouteImport.update({
   id: '/fatturazione-elettronica',
   path: '/fatturazione-elettronica',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FacturationArtisanRoute = FacturationArtisanRouteImport.update({
+  id: '/facturation-artisan',
+  path: '/facturation-artisan',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FacturationElectroniqueRoute = FacturationElectroniqueRouteImport.update({
@@ -137,6 +143,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$lang': typeof LangRoute
   '/e-rechnung': typeof ERechnungRoute
+  '/facturation-artisan': typeof FacturationArtisanRoute
   '/facturation-electronique': typeof FacturationElectroniqueRoute
   '/fatturazione-elettronica': typeof FatturazioneElettronicaRoute
   '/faturacao-eletronica': typeof FaturacaoEletronicaRoute
@@ -159,6 +166,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$lang': typeof LangRoute
   '/e-rechnung': typeof ERechnungRoute
+  '/facturation-artisan': typeof FacturationArtisanRoute
   '/facturation-electronique': typeof FacturationElectroniqueRoute
   '/fatturazione-elettronica': typeof FatturazioneElettronicaRoute
   '/faturacao-eletronica': typeof FaturacaoEletronicaRoute
@@ -182,6 +190,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/$lang': typeof LangRoute
   '/e-rechnung': typeof ERechnungRoute
+  '/facturation-artisan': typeof FacturationArtisanRoute
   '/facturation-electronique': typeof FacturationElectroniqueRoute
   '/fatturazione-elettronica': typeof FatturazioneElettronicaRoute
   '/faturacao-eletronica': typeof FaturacaoEletronicaRoute
@@ -206,6 +215,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$lang'
     | '/e-rechnung'
+    | '/facturation-artisan'
     | '/facturation-electronique'
     | '/fatturazione-elettronica'
     | '/faturacao-eletronica'
@@ -228,6 +238,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$lang'
     | '/e-rechnung'
+    | '/facturation-artisan'
     | '/facturation-electronique'
     | '/fatturazione-elettronica'
     | '/faturacao-eletronica'
@@ -250,6 +261,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$lang'
     | '/e-rechnung'
+    | '/facturation-artisan'
     | '/facturation-electronique'
     | '/fatturazione-elettronica'
     | '/faturacao-eletronica'
@@ -273,6 +285,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   LangRoute: typeof LangRoute
   ERechnungRoute: typeof ERechnungRoute
+  FacturationArtisanRoute: typeof FacturationArtisanRoute
   FacturationElectroniqueRoute: typeof FacturationElectroniqueRoute
   FatturazioneElettronicaRoute: typeof FatturazioneElettronicaRoute
   FaturacaoEletronicaRoute: typeof FaturacaoEletronicaRoute
@@ -320,6 +333,13 @@ declare module '@tanstack/react-router' {
       path: '/fatturazione-elettronica'
       fullPath: '/fatturazione-elettronica'
       preLoaderRoute: typeof FatturazioneElettronicaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/facturation-artisan': {
+      id: '/facturation-artisan'
+      path: '/facturation-artisan'
+      fullPath: '/facturation-artisan'
+      preLoaderRoute: typeof FacturationArtisanRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/facturation-electronique': {
@@ -441,6 +461,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   LangRoute: LangRoute,
   ERechnungRoute: ERechnungRoute,
+  FacturationArtisanRoute: FacturationArtisanRoute,
   FacturationElectroniqueRoute: FacturationElectroniqueRoute,
   FatturazioneElettronicaRoute: FatturazioneElettronicaRoute,
   FaturacaoEletronicaRoute: FaturacaoEletronicaRoute,

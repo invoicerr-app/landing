@@ -58,7 +58,7 @@ export function GuideLinks({ current }: { current: string }) {
                     </h2>
                     <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{copy.note}</p>
                     {GROUP_ORDER.map((group) => {
-                        const entries = CONTENT_PAGES.filter((entry) => entry.group === group && entry.path !== current)
+                        const entries = CONTENT_PAGES.filter((entry) => entry.group === group && entry.path !== current && !entry.notLinkedFrom?.includes(current))
                         return (
                             <div key={group} className="mt-6">
                                 <h3 className="text-xs font-medium uppercase tracking-wider text-muted-foreground">{copy.groups[group]}</h3>
