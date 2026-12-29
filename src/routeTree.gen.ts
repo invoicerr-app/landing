@@ -51,14 +51,14 @@ const FatturazioneElettronicaRoute = FatturazioneElettronicaRouteImport.update({
   path: '/fatturazione-elettronica',
   getParentRoute: () => rootRouteImport,
 } as any)
-const FacturationArtisanRoute = FacturationArtisanRouteImport.update({
-  id: '/facturation-artisan',
-  path: '/facturation-artisan',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const FacturationElectroniqueRoute = FacturationElectroniqueRouteImport.update({
   id: '/facturation-electronique',
   path: '/facturation-electronique',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FacturationArtisanRoute = FacturationArtisanRouteImport.update({
+  id: '/facturation-artisan',
+  path: '/facturation-artisan',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ERechnungRoute = ERechnungRouteImport.update({
@@ -335,18 +335,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FatturazioneElettronicaRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/facturation-artisan': {
-      id: '/facturation-artisan'
-      path: '/facturation-artisan'
-      fullPath: '/facturation-artisan'
-      preLoaderRoute: typeof FacturationArtisanRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/facturation-electronique': {
       id: '/facturation-electronique'
       path: '/facturation-electronique'
       fullPath: '/facturation-electronique'
       preLoaderRoute: typeof FacturationElectroniqueRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/facturation-artisan': {
+      id: '/facturation-artisan'
+      path: '/facturation-artisan'
+      fullPath: '/facturation-artisan'
+      preLoaderRoute: typeof FacturationArtisanRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/e-rechnung': {

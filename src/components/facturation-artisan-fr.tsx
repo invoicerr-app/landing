@@ -15,7 +15,7 @@ const SOURCES = [
     },
     {
         label: 'BOFiP, travaux dans les logements',
-        href: 'https://bofip.impots.gouv.fr/bofip/1742-PGP.html/identifiant=BOI-TVA-LIQ-30-20-90-40-20251022',
+        href: 'https://bofip.impots.gouv.fr/bofip/1742-PGP.html',
     },
     { label: 'Entreprendre.Service-Public, facturation', href: 'https://entreprendre.service-public.gouv.fr/vosdroits/F23208' },
     { label: 'Entreprendre.Service-Public, documents commerciaux', href: 'https://entreprendre.service-public.gouv.fr/vosdroits/F37371' },
@@ -84,10 +84,10 @@ export function FacturationArtisanFr() {
                     pas cette mention, écrivez-la dans les notes.
                 </p>
                 <p>
-                    Si une assurance professionnelle est obligatoire dans votre métier, vos devis et factures
-                    doivent indiquer l'assureur ou le garant, ses coordonnées et la couverture géographique.
-                    Saisissez ces informations dans un champ personnalisé ou dans les notes pour qu'elles
-                    figurent sur le PDF.
+                    Si votre métier est soumis à l'assurance décennale, joignez l'attestation de votre
+                    assureur à vos devis et à vos factures. Si une autre assurance professionnelle est
+                    obligatoire, indiquez-y cette assurance, les coordonnées de l'assureur ou du garant et la
+                    couverture géographique, dans un champ personnalisé ou dans les notes.
                 </p>
             </GuideSection>
 
@@ -101,7 +101,9 @@ export function FacturationArtisanFr() {
                     Invoicerr n'est pas une plateforme agréée. Vous ouvrez un compte chez l'une des
                     plateformes auxquelles il se raccorde et vous saisissez vos identifiants dans les
                     réglages. La facture destinée à un professionnel français part alors par cette plateforme
-                    quand vous la validez.
+                    quand vous la validez. Les factures d'acompte et de solde partent aussi par la
+                    plateforme, mais Invoicerr ne les identifie pas encore comme telles dans le fichier
+                    transmis.
                 </p>
                 <p>
                     Déclarez aussi la taille de votre entreprise et votre éventuelle appartenance à un groupe
@@ -111,7 +113,8 @@ export function FacturationArtisanFr() {
                 <p>
                     Les factures aux particuliers ne sont en principe pas des factures électroniques au sens
                     de la réforme. Certaines de leurs données peuvent devoir être transmises à
-                    l'administration&nbsp;: ne comptez pas sur Invoicerr pour cette transmission aujourd'hui.
+                    l'administration, à partir du 1er septembre 2027 pour les PME et les
+                    micro-entreprises&nbsp;: ne comptez pas sur Invoicerr pour cette transmission aujourd'hui.
                 </p>
                 <p>
                     <A href="/facturation-electronique/">Comprendre la réforme</A>
