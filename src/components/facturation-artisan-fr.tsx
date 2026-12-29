@@ -76,7 +76,7 @@ export function FacturationArtisanFr() {
                 <p>
                     Les taux français de 20, 10, 5,5 et 2,1&nbsp;% se choisissent ligne par ligne. En
                     franchise en base, vous activez l'exonération&nbsp;: les lignes passent à 0&nbsp;% et la
-                    mention «&nbsp;TVA non applicable, art. 293&nbsp;B du CGI&nbsp;» s'imprime.
+                    mention «&nbsp;TVA non applicable, art.&nbsp;293&nbsp;B du CGI&nbsp;» s'imprime.
                 </p>
                 <p>
                     Pour des travaux à taux réduit dans un logement achevé depuis plus de deux ans, le client
