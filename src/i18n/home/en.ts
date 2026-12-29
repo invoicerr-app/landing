@@ -109,8 +109,8 @@ export const en = {
         channels: {
             FR: 'In beta: SUPER PDP or Iopole, approved platforms, with your own account; Chorus Pro for public buyers.',
             DE: 'PDF with the e-invoice XML attached.',
-            IT: 'National clearance, reached by certified e-mail (PEC).',
-            PL: 'National clearance: the tax office returns the invoice number.',
+            IT: 'In beta: national clearance, reached by certified e-mail (PEC). Sending not yet tested.',
+            PL: 'In beta: national clearance; the tax office returns the invoice number.',
             PT: 'PDF with the e-invoice XML attached.',
         },
     },

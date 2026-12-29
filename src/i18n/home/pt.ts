@@ -95,8 +95,8 @@ const copy: HomeCopy = {
         channels: {
             FR: "Em beta: SUPER PDP ou Iopole, plataformas aprovadas, com a sua própria conta; Chorus Pro para compradores públicos.",
             DE: "PDF com o XML da fatura eletrónica em anexo.",
-            IT: "Validação nacional, através de correio eletrónico certificado (PEC).",
-            PL: "Validação nacional: a administração fiscal devolve o número da fatura.",
+            IT: "Em beta: validação nacional, através de correio eletrónico certificado (PEC). Envio ainda não testado.",
+            PL: "Em beta: validação nacional; a administração fiscal devolve o número da fatura.",
             PT: "PDF com o XML da fatura eletrónica em anexo.",
         },
     },

@@ -95,8 +95,8 @@ const copy: HomeCopy = {
         channels: {
             FR: 'W wersji beta: SUPER PDP lub Iopole, akredytowane platformy, z własnym kontem; Chorus Pro dla odbiorców publicznych.',
             DE: 'PDF z załączonym plikiem XML e-faktury.',
-            IT: 'Centralny system krajowy, dostępny przez certyfikowaną pocztę elektroniczną (PEC).',
-            PL: 'Centralny system krajowy: urząd skarbowy zwraca numer faktury.',
+            IT: 'W wersji beta: centralny system krajowy, dostępny przez certyfikowaną pocztę elektroniczną (PEC). Wysyłka jeszcze nieprzetestowana.',
+            PL: 'W wersji beta: centralny system krajowy; urząd skarbowy zwraca numer faktury.',
             PT: 'PDF z załączonym plikiem XML e-faktury.',
         },
     },

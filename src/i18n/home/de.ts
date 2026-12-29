@@ -95,8 +95,8 @@ const copy: HomeCopy = {
         channels: {
             FR: 'In der Beta: SUPER PDP oder Iopole, zugelassene Plattformen, mit Ihrem eigenen Konto; Chorus Pro für öffentliche Auftraggeber.',
             DE: 'PDF mit eingebettetem E-Rechnungs-XML.',
-            IT: 'Nationale Freigabe (Clearance) über zertifizierte E-Mail (PEC).',
-            PL: 'Nationale Freigabe: Die Steuerbehörde vergibt die Rechnungsnummer.',
+            IT: 'In der Beta: Nationale Freigabe (Clearance) über zertifizierte E-Mail (PEC). Versand noch nicht getestet.',
+            PL: 'In der Beta: Nationale Freigabe; die Steuerbehörde vergibt die Rechnungsnummer.',
             PT: 'PDF mit eingebettetem E-Rechnungs-XML.',
         },
     },

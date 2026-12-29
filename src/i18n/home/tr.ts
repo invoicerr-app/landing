@@ -95,8 +95,8 @@ const copy: HomeCopy = {
         channels: {
             FR: "Beta sürümünde: onaylı platformlar SUPER PDP veya Iopole, kendi hesabınızla; kamu alıcıları için Chorus Pro.",
             DE: "E-fatura XML'i eklenmiş PDF.",
-            IT: "Ulusal merkezi onay sistemine kayıtlı elektronik posta (PEC) ile ulaşılır.",
-            PL: "Ulusal merkezi onay sisteminde vergi dairesi fatura numarasını geri gönderir.",
+            IT: "Beta sürümünde: ulusal merkezi onay sistemine kayıtlı elektronik posta (PEC) ile ulaşılır. Gönderim henüz test edilmedi.",
+            PL: "Beta sürümünde: ulusal merkezi onay sistemi; vergi dairesi fatura numarasını geri gönderir.",
             PT: "E-fatura XML'i eklenmiş PDF.",
         },
     },

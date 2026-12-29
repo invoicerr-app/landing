@@ -95,8 +95,8 @@ const copy: HomeCopy = {
         channels: {
             FR: 'In beta: SUPER PDP o Iopole, piattaforme accreditate, con il tuo account; Chorus Pro per la pubblica amministrazione.',
             DE: "PDF con l'XML della fattura elettronica allegato.",
-            IT: 'Validazione nazionale, tramite posta elettronica certificata (PEC).',
-            PL: "Validazione nazionale: l'amministrazione fiscale restituisce il numero della fattura.",
+            IT: 'In beta: validazione nazionale, tramite posta elettronica certificata (PEC). Invio non ancora testato.',
+            PL: "In beta: validazione nazionale; l'amministrazione fiscale restituisce il numero della fattura.",
             PT: "PDF con l'XML della fattura elettronica allegato.",
         },
     },

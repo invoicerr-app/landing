@@ -95,8 +95,8 @@ const copy: HomeCopy = {
         channels: {
             FR: "In bèta: SUPER PDP of Iopole, erkende platforms, met je eigen account; Chorus Pro voor overheidsafnemers.",
             DE: "Pdf met de XML van de e-factuur als bijlage.",
-            IT: "Nationaal clearanceplatform, bereikt via gecertificeerde e-mail (PEC).",
-            PL: "Nationaal clearanceplatform: de belastingdienst geeft het factuurnummer terug.",
+            IT: "In bèta: nationaal clearanceplatform, bereikt via gecertificeerde e-mail (PEC). Verzenden nog niet getest.",
+            PL: "In bèta: nationaal clearanceplatform; de belastingdienst geeft het factuurnummer terug.",
             PT: "Pdf met de XML van de e-factuur als bijlage.",
         },
     },
