@@ -9,11 +9,12 @@ import { links } from '@/lib/links'
 
 const linkClass = 'underline decoration-border underline-offset-4 hover:text-foreground hover:decoration-primary'
 
-export function GuideHero({ title, children }: { title: string; children: React.ReactNode }) {
+export function GuideHero({ title, actions, children }: { title: string; actions?: React.ReactNode; children: React.ReactNode }) {
     return (
         <section className="mx-auto max-w-3xl px-5 pb-4 pt-28 sm:pt-36">
             <h1 className="enter text-balance text-4xl font-semibold tracking-tight [animation-delay:90ms] sm:text-5xl">{title}</h1>
             <p className="enter mt-6 text-pretty text-lg leading-relaxed text-muted-foreground [animation-delay:180ms]">{children}</p>
+            {actions ? <div className="enter mt-8 flex flex-wrap gap-3 [animation-delay:270ms]">{actions}</div> : null}
         </section>
     )
 }
