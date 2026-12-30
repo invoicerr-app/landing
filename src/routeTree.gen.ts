@@ -14,6 +14,7 @@ import { Route as KsefRouteImport } from './routes/ksef'
 import { Route as FaturacaoEletronicaRouteImport } from './routes/faturacao-eletronica'
 import { Route as FatturazioneElettronicaRouteImport } from './routes/fatturazione-elettronica'
 import { Route as FacturationElectroniqueRouteImport } from './routes/facturation-electronique'
+import { Route as FacturationArtisanRouteImport } from './routes/facturation-artisan'
 import { Route as ERechnungRouteImport } from './routes/e-rechnung'
 import { Route as LangRouteImport } from './routes/$lang'
 import { Route as IndexRouteImport } from './routes/index'
@@ -24,6 +25,7 @@ import { Route as WaitlistItRouteImport } from './routes/waitlist.it'
 import { Route as WaitlistFrRouteImport } from './routes/waitlist.fr'
 import { Route as WaitlistDeRouteImport } from './routes/waitlist.de'
 import { Route as FacturationElectroniquePlateformeAgreeeRouteImport } from './routes/facturation-electronique_.plateforme-agreee'
+import { Route as FacturationElectroniqueLogicielOpenSourceRouteImport } from './routes/facturation-electronique_.logiciel-open-source'
 import { Route as EuropeVidaRouteImport } from './routes/europe.vida'
 import { Route as EuropeEInvoicingMandatesRouteImport } from './routes/europe.e-invoicing-mandates'
 import { Route as ERechnungXrechnungRouteImport } from './routes/e-rechnung_.xrechnung'
@@ -53,6 +55,11 @@ const FatturazioneElettronicaRoute = FatturazioneElettronicaRouteImport.update({
 const FacturationElectroniqueRoute = FacturationElectroniqueRouteImport.update({
   id: '/facturation-electronique',
   path: '/facturation-electronique',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FacturationArtisanRoute = FacturationArtisanRouteImport.update({
+  id: '/facturation-artisan',
+  path: '/facturation-artisan',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ERechnungRoute = ERechnungRouteImport.update({
@@ -106,6 +113,12 @@ const FacturationElectroniquePlateformeAgreeeRoute =
     path: '/facturation-electronique/plateforme-agreee',
     getParentRoute: () => rootRouteImport,
   } as any)
+const FacturationElectroniqueLogicielOpenSourceRoute =
+  FacturationElectroniqueLogicielOpenSourceRouteImport.update({
+    id: '/facturation-electronique_/logiciel-open-source',
+    path: '/facturation-electronique/logiciel-open-source',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const EuropeVidaRoute = EuropeVidaRouteImport.update({
   id: '/europe/vida',
   path: '/europe/vida',
@@ -137,6 +150,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$lang': typeof LangRoute
   '/e-rechnung': typeof ERechnungRoute
+  '/facturation-artisan': typeof FacturationArtisanRoute
   '/facturation-electronique': typeof FacturationElectroniqueRoute
   '/fatturazione-elettronica': typeof FatturazioneElettronicaRoute
   '/faturacao-eletronica': typeof FaturacaoEletronicaRoute
@@ -147,6 +161,7 @@ export interface FileRoutesByFullPath {
   '/e-rechnung/xrechnung': typeof ERechnungXrechnungRoute
   '/europe/e-invoicing-mandates': typeof EuropeEInvoicingMandatesRoute
   '/europe/vida': typeof EuropeVidaRoute
+  '/facturation-electronique/logiciel-open-source': typeof FacturationElectroniqueLogicielOpenSourceRoute
   '/facturation-electronique/plateforme-agreee': typeof FacturationElectroniquePlateformeAgreeeRoute
   '/waitlist/de': typeof WaitlistDeRoute
   '/waitlist/fr': typeof WaitlistFrRoute
@@ -159,6 +174,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$lang': typeof LangRoute
   '/e-rechnung': typeof ERechnungRoute
+  '/facturation-artisan': typeof FacturationArtisanRoute
   '/facturation-electronique': typeof FacturationElectroniqueRoute
   '/fatturazione-elettronica': typeof FatturazioneElettronicaRoute
   '/faturacao-eletronica': typeof FaturacaoEletronicaRoute
@@ -169,6 +185,7 @@ export interface FileRoutesByTo {
   '/e-rechnung/xrechnung': typeof ERechnungXrechnungRoute
   '/europe/e-invoicing-mandates': typeof EuropeEInvoicingMandatesRoute
   '/europe/vida': typeof EuropeVidaRoute
+  '/facturation-electronique/logiciel-open-source': typeof FacturationElectroniqueLogicielOpenSourceRoute
   '/facturation-electronique/plateforme-agreee': typeof FacturationElectroniquePlateformeAgreeeRoute
   '/waitlist/de': typeof WaitlistDeRoute
   '/waitlist/fr': typeof WaitlistFrRoute
@@ -182,6 +199,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/$lang': typeof LangRoute
   '/e-rechnung': typeof ERechnungRoute
+  '/facturation-artisan': typeof FacturationArtisanRoute
   '/facturation-electronique': typeof FacturationElectroniqueRoute
   '/fatturazione-elettronica': typeof FatturazioneElettronicaRoute
   '/faturacao-eletronica': typeof FaturacaoEletronicaRoute
@@ -192,6 +210,7 @@ export interface FileRoutesById {
   '/e-rechnung_/xrechnung': typeof ERechnungXrechnungRoute
   '/europe/e-invoicing-mandates': typeof EuropeEInvoicingMandatesRoute
   '/europe/vida': typeof EuropeVidaRoute
+  '/facturation-electronique_/logiciel-open-source': typeof FacturationElectroniqueLogicielOpenSourceRoute
   '/facturation-electronique_/plateforme-agreee': typeof FacturationElectroniquePlateformeAgreeeRoute
   '/waitlist/de': typeof WaitlistDeRoute
   '/waitlist/fr': typeof WaitlistFrRoute
@@ -206,6 +225,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$lang'
     | '/e-rechnung'
+    | '/facturation-artisan'
     | '/facturation-electronique'
     | '/fatturazione-elettronica'
     | '/faturacao-eletronica'
@@ -216,6 +236,7 @@ export interface FileRouteTypes {
     | '/e-rechnung/xrechnung'
     | '/europe/e-invoicing-mandates'
     | '/europe/vida'
+    | '/facturation-electronique/logiciel-open-source'
     | '/facturation-electronique/plateforme-agreee'
     | '/waitlist/de'
     | '/waitlist/fr'
@@ -228,6 +249,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$lang'
     | '/e-rechnung'
+    | '/facturation-artisan'
     | '/facturation-electronique'
     | '/fatturazione-elettronica'
     | '/faturacao-eletronica'
@@ -238,6 +260,7 @@ export interface FileRouteTypes {
     | '/e-rechnung/xrechnung'
     | '/europe/e-invoicing-mandates'
     | '/europe/vida'
+    | '/facturation-electronique/logiciel-open-source'
     | '/facturation-electronique/plateforme-agreee'
     | '/waitlist/de'
     | '/waitlist/fr'
@@ -250,6 +273,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$lang'
     | '/e-rechnung'
+    | '/facturation-artisan'
     | '/facturation-electronique'
     | '/fatturazione-elettronica'
     | '/faturacao-eletronica'
@@ -260,6 +284,7 @@ export interface FileRouteTypes {
     | '/e-rechnung_/xrechnung'
     | '/europe/e-invoicing-mandates'
     | '/europe/vida'
+    | '/facturation-electronique_/logiciel-open-source'
     | '/facturation-electronique_/plateforme-agreee'
     | '/waitlist/de'
     | '/waitlist/fr'
@@ -273,6 +298,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   LangRoute: typeof LangRoute
   ERechnungRoute: typeof ERechnungRoute
+  FacturationArtisanRoute: typeof FacturationArtisanRoute
   FacturationElectroniqueRoute: typeof FacturationElectroniqueRoute
   FatturazioneElettronicaRoute: typeof FatturazioneElettronicaRoute
   FaturacaoEletronicaRoute: typeof FaturacaoEletronicaRoute
@@ -283,6 +309,7 @@ export interface RootRouteChildren {
   ERechnungXrechnungRoute: typeof ERechnungXrechnungRoute
   EuropeEInvoicingMandatesRoute: typeof EuropeEInvoicingMandatesRoute
   EuropeVidaRoute: typeof EuropeVidaRoute
+  FacturationElectroniqueLogicielOpenSourceRoute: typeof FacturationElectroniqueLogicielOpenSourceRoute
   FacturationElectroniquePlateformeAgreeeRoute: typeof FacturationElectroniquePlateformeAgreeeRoute
   WaitlistDeRoute: typeof WaitlistDeRoute
   WaitlistFrRoute: typeof WaitlistFrRoute
@@ -327,6 +354,13 @@ declare module '@tanstack/react-router' {
       path: '/facturation-electronique'
       fullPath: '/facturation-electronique'
       preLoaderRoute: typeof FacturationElectroniqueRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/facturation-artisan': {
+      id: '/facturation-artisan'
+      path: '/facturation-artisan'
+      fullPath: '/facturation-artisan'
+      preLoaderRoute: typeof FacturationArtisanRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/e-rechnung': {
@@ -399,6 +433,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FacturationElectroniquePlateformeAgreeeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/facturation-electronique_/logiciel-open-source': {
+      id: '/facturation-electronique_/logiciel-open-source'
+      path: '/facturation-electronique/logiciel-open-source'
+      fullPath: '/facturation-electronique/logiciel-open-source'
+      preLoaderRoute: typeof FacturationElectroniqueLogicielOpenSourceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/europe/vida': {
       id: '/europe/vida'
       path: '/europe/vida'
@@ -441,6 +482,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   LangRoute: LangRoute,
   ERechnungRoute: ERechnungRoute,
+  FacturationArtisanRoute: FacturationArtisanRoute,
   FacturationElectroniqueRoute: FacturationElectroniqueRoute,
   FatturazioneElettronicaRoute: FatturazioneElettronicaRoute,
   FaturacaoEletronicaRoute: FaturacaoEletronicaRoute,
@@ -451,6 +493,8 @@ const rootRouteChildren: RootRouteChildren = {
   ERechnungXrechnungRoute: ERechnungXrechnungRoute,
   EuropeEInvoicingMandatesRoute: EuropeEInvoicingMandatesRoute,
   EuropeVidaRoute: EuropeVidaRoute,
+  FacturationElectroniqueLogicielOpenSourceRoute:
+    FacturationElectroniqueLogicielOpenSourceRoute,
   FacturationElectroniquePlateformeAgreeeRoute:
     FacturationElectroniquePlateformeAgreeeRoute,
   WaitlistDeRoute: WaitlistDeRoute,

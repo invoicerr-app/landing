@@ -32,6 +32,11 @@ Around them, the pages that span the five countries, and two that go deeper into
 - [Peppol](https://invoicerr.app/e-invoicing/peppol/): the network, not the format: access points, participant identifiers, the four-corner model, and whether a business needs it
 - [Choisir sa plateforme agréée](https://invoicerr.app/facturation-electronique/plateforme-agreee/): in French, what an approved platform does in France, how to check that it is approved, and how to connect to it
 - [XRechnung oder ZUGFeRD?](https://invoicerr.app/e-rechnung/xrechnung/): in German, which format to send to which recipient: public or private buyer, Leitweg-ID, submission channel
+- [Facturation électronique open source](https://invoicerr.app/facturation-electronique/logiciel-open-source/): in French, what Invoicerr does with SUPER PDP and Iopole, in beta, what has been tested in sandbox, and what is left to the business
+
+## Use cases
+
+- [Facturation pour artisans](https://invoicerr.app/facturation-artisan/): in French, signed quote, deposit and balance invoices, VAT mentions and the e-invoicing reform for a tradesperson who self-hosts, with what the app does not do
 
 ## Hosted version
 

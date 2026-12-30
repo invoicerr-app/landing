@@ -27,6 +27,8 @@ export interface ContentPage {
     /** One line under that link text, same language as the label. */
     blurb: string
     group: 'country' | 'europe' | 'topic'
+    /** Paths of the pages whose guide links leave this one out, for a page whose content has to stay put. */
+    notLinkedFrom?: string[]
 }
 
 export const CONTENT_PAGES: ContentPage[] = [
@@ -170,6 +172,37 @@ export const CONTENT_PAGES: ContentPage[] = [
         label: 'XRechnung oder ZUGFeRD?',
         blurb: 'Welches Format an welchen Empfänger, über welchen Weg.',
         group: 'topic',
+    },
+    {
+        path: '/facturation-artisan',
+        lang: 'fr',
+        title: 'Devis et facture pour artisan, auto-hébergé · Invoicerr',
+        description:
+            "Devis signé en ligne, acompte, solde et TVA : un logiciel libre de facturation que l'artisan installe sur son serveur. Ce qu'il fait, et ses limites.",
+        name: 'Facturation auto-hébergée pour artisans',
+        breadcrumb: [{ name: 'Facturation pour artisans', path: '/facturation-artisan' }],
+        label: 'Facturation pour artisans',
+        blurb: 'Du devis signé à la facture payée, sur votre serveur.',
+        group: 'topic',
+        // Retitled on 2026-12-27 and measured on 2027-01-27: drop this line after the measurement.
+        notLinkedFrom: ['/europe/e-invoicing-mandates'],
+    },
+    {
+        path: '/facturation-electronique/logiciel-open-source',
+        lang: 'fr',
+        title: 'Logiciel de facturation électronique open source · Invoicerr',
+        description:
+            'Envoi et réception par votre propre compte SUPER PDP, en bêta, avec un logiciel libre à héberger vous-même. Ce qui est testé et ce qu\'il vous reste à faire.',
+        name: 'Facturation électronique avec un logiciel open source',
+        breadcrumb: [
+            { name: 'Facturation électronique', path: '/facturation-electronique' },
+            { name: 'Logiciel open source', path: '/facturation-electronique/logiciel-open-source' },
+        ],
+        label: 'Facturation électronique open source',
+        blurb: 'Ce qu\'Invoicerr fait avec SUPER PDP et Iopole, en bêta, et ce qu\'il vous reste à faire.',
+        group: 'topic',
+        // Retitled on 2026-12-27 and measured on 2027-01-27: drop this line after the measurement.
+        notLinkedFrom: ['/europe/e-invoicing-mandates'],
     },
 ]
 
