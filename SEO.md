@@ -242,7 +242,7 @@ In descending order of expected return:
   the app's language picker currently exposes 9 of the 19. The star count is read live from the
   GitHub API and falls back to "700+", which is correct at 722.
 - **Connected platforms.** The "Platforms" section, the channel chips and the guides name SUPER PDP,
-  Iopole, Billit, Invopop, Chorus Pro, KSeF, the SdI over PEC and e-mail: each one is a transport in
+  Iopole, Chorus Pro, KSeF, the SdI over PEC and e-mail: each one is a transport in
   the application and an entry of its operator catalogue. A-Cube is not named, although the app has a
   transport for it: the app refuses it for Italian companies, so it is not a way to reach the SdI. The
   page never calls Invoicerr an approved platform; it is software connected to them.

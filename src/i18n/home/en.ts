@@ -90,7 +90,7 @@ export const en = {
         tablist: 'Country',
         shipping: 'Five countries ship today. A new one adds its data files in the same shape, and the app reads them.',
         platformsTitle: "Already connected to France's approved platforms",
-        platformsBody: 'Four approved platforms and Chorus Pro in France, the SdI in Italy and KSeF in Poland. You choose the channel in your company settings.',
+        platformsBody: 'In beta: SUPER PDP and Iopole, with your own account, and Chorus Pro in France; KSeF in Poland; the SdI in Italy (sending not yet tested). You choose the channel in your company settings.',
         platformsNote: 'Invoicerr is invoicing software, not an approved platform itself: it builds the invoice, the platform delivers it.',
         sheetTitle: 'Company settings',
         sheetAsks: 'What the app asks a company in {country}',
@@ -107,10 +107,10 @@ export const en = {
         // Per country, the lines that are not names or legal references.
         hints: { siren: '9 or 14 digits', ustid: 'DE + 9 digits' },
         channels: {
-            FR: 'Approved platform, mandatory since September 2026: SUPER PDP, Iopole, Billit or Invopop. Chorus Pro for public buyers.',
+            FR: 'In beta: SUPER PDP or Iopole, approved platforms, with your own account; Chorus Pro for public buyers.',
             DE: 'PDF with the e-invoice XML attached.',
-            IT: 'National clearance, reached by certified e-mail (PEC).',
-            PL: 'National clearance: the tax office returns the invoice number.',
+            IT: 'In beta: national clearance, reached by certified e-mail (PEC). Sending not yet tested.',
+            PL: 'In beta: national clearance; the tax office returns the invoice number.',
             PT: 'PDF with the e-invoice XML attached.',
         },
     },
@@ -146,7 +146,7 @@ export const en = {
         features: {
             clearance: {
                 title: 'It clears the tax office',
-                body: 'Where a country runs a national platform, Invoicerr sends the invoice through it and tracks the answer. The channel per country is picked once, in the company settings.',
+                body: 'In beta, where a country runs a national platform, Invoicerr sends the invoice through it and tracks the answer. The channel per country is picked once, in the company settings.',
             },
             time: {
                 title: 'Hours turn into invoice lines',

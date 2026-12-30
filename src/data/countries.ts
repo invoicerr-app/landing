@@ -24,7 +24,7 @@ export const countries: CountryFacts[] = [
         ],
         vatRates: [20, 10, 5.5, 2.1, 0],
         format: 'Factur-X',
-        channel: { name: 'PDP', detail: 'Approved platform, mandatory since September 2026: SUPER PDP, Iopole, Billit or Invopop. Chorus Pro for public buyers.' },
+        channel: { name: 'PDP', detail: 'In beta: SUPER PDP or Iopole, approved platforms, with your own account; Chorus Pro for public buyers.' },
         retention: { years: 10, source: 'C. com. art. L123-22' },
     },
     {
@@ -44,7 +44,7 @@ export const countries: CountryFacts[] = [
         identifiers: [{ label: 'Partita IVA' }, { label: 'Codice Fiscale' }, { label: 'Codice Destinatario (SdI)' }],
         vatRates: [22, 10, 5, 4, 0],
         format: 'FatturaPA',
-        channel: { name: 'SdI', detail: 'National clearance, reached by certified e-mail (PEC).' },
+        channel: { name: 'SdI', detail: 'In beta: national clearance, reached by certified e-mail (PEC). Sending not yet tested.' },
     },
     {
         code: 'PL',
@@ -53,7 +53,7 @@ export const countries: CountryFacts[] = [
         identifiers: [{ label: 'NIP' }],
         vatRates: [23, 8, 5, 0],
         format: 'FA(3)',
-        channel: { name: 'KSeF', detail: 'National clearance: the tax office returns the invoice number.' },
+        channel: { name: 'KSeF', detail: 'In beta: national clearance; the tax office returns the invoice number.' },
         retention: { years: 5, source: 'Ustawa o VAT art. 112' },
     },
     {

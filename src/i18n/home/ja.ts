@@ -77,7 +77,7 @@ const copy: HomeCopy = {
         tablist: '国',
         shipping: '現在は5か国に対応。新しい国も同じ形式のデータファイルを足せば、アプリが読み込みます。',
         platformsTitle: 'フランスの認定プラットフォームと連携済み',
-        platformsBody: 'フランスの認定プラットフォーム4社とChorus Pro、イタリアのSdI、ポーランドのKSeFに対応しています。送信経路は会社設定で選べます。',
+        platformsBody: 'ベータ版の対応先は、フランスのSUPER PDPとIopole（ご自身のアカウントを使用）およびChorus Pro、ポーランドのKSeF、イタリアのSdI（送信は未テスト）です。送信経路は会社設定で選べます。',
         platformsNote: 'Invoicerrは請求書ソフトで、認定プラットフォームではありません。請求書を作るのがInvoicerr、届けるのがプラットフォームです。',
         sheetTitle: '会社設定',
         sheetAsks: '{country}の会社に求められる項目',
@@ -93,10 +93,10 @@ const copy: HomeCopy = {
         email: 'メール',
         hints: { siren: '9桁または14桁', ustid: 'DE＋9桁' },
         channels: {
-            FR: '認定プラットフォーム（2026年9月から義務化）はSUPER PDP、Iopole、Billit、Invopop。公共機関向けはChorus Pro。',
+            FR: 'ベータ版：認定プラットフォームのSUPER PDPまたはIopole（ご自身のアカウントを使用）。公共機関向けはChorus Pro。',
             DE: '電子インボイスのXMLを添付したPDF。',
-            IT: '国のクリアランス方式。認証メール（PEC）で送信します。',
-            PL: '国のクリアランス方式で、税務当局が請求書番号を返します。',
+            IT: 'ベータ版：国のクリアランス方式。認証メール（PEC）で送信します。送信は未テストです。',
+            PL: 'ベータ版：国のクリアランス方式で、税務当局が請求書番号を返します。',
             PT: '電子インボイスのXMLを添付したPDF。',
         },
     },
@@ -132,7 +132,7 @@ const copy: HomeCopy = {
         features: {
             clearance: {
                 title: '税務当局への送信まで',
-                body: '国のプラットフォームがあれば、Invoicerrはそこを通じて請求書を送信し、結果を追跡します。送信経路は会社設定で国ごとに一度選ぶだけです。',
+                body: 'ベータ版では、国のプラットフォームがあれば、Invoicerrはそこを通じて請求書を送信し、結果を追跡します。送信経路は会社設定で国ごとに一度選ぶだけです。',
             },
             time: {
                 title: '作業時間がそのまま請求明細に',

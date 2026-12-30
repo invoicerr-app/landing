@@ -77,7 +77,7 @@ const copy: HomeCopy = {
         tablist: "País",
         shipping: "Cinco países estão disponíveis hoje. Um novo país acrescenta os seus ficheiros de dados no mesmo formato, e a aplicação lê-os.",
         platformsTitle: "Já ligado às plataformas aprovadas em França",
-        platformsBody: "Quatro plataformas aprovadas e o Chorus Pro em França, o SdI em Itália e o KSeF na Polónia. O canal escolhe-se nas definições da empresa.",
+        platformsBody: "Em beta: SUPER PDP e Iopole, com a sua própria conta, e o Chorus Pro em França; o KSeF na Polónia; o SdI em Itália (envio ainda não testado). O canal escolhe-se nas definições da empresa.",
         platformsNote: "O Invoicerr é um software de faturação, não uma plataforma aprovada: cria a fatura, e a plataforma entrega-a.",
         sheetTitle: "Definições da empresa",
         sheetAsks: "O que a aplicação pede a uma empresa em {country}",
@@ -93,10 +93,10 @@ const copy: HomeCopy = {
         email: "E-mail",
         hints: { siren: "9 ou 14 dígitos", ustid: "DE + 9 dígitos" },
         channels: {
-            FR: "Plataforma aprovada, obrigatória desde setembro de 2026: SUPER PDP, Iopole, Billit ou Invopop. Chorus Pro para compradores públicos.",
+            FR: "Em beta: SUPER PDP ou Iopole, plataformas aprovadas, com a sua própria conta; Chorus Pro para compradores públicos.",
             DE: "PDF com o XML da fatura eletrónica em anexo.",
-            IT: "Validação nacional, através de correio eletrónico certificado (PEC).",
-            PL: "Validação nacional: a administração fiscal devolve o número da fatura.",
+            IT: "Em beta: validação nacional, através de correio eletrónico certificado (PEC). Envio ainda não testado.",
+            PL: "Em beta: validação nacional; a administração fiscal devolve o número da fatura.",
             PT: "PDF com o XML da fatura eletrónica em anexo.",
         },
     },
@@ -132,7 +132,7 @@ const copy: HomeCopy = {
         features: {
             clearance: {
                 title: "Comunica com a administração fiscal",
-                body: "Quando um país tem uma plataforma nacional, o Invoicerr envia a fatura por essa plataforma e acompanha a resposta. O canal de cada país escolhe-se uma vez, nas definições da empresa.",
+                body: "Em beta, quando um país tem uma plataforma nacional, o Invoicerr envia a fatura por essa plataforma e acompanha a resposta. O canal de cada país escolhe-se uma vez, nas definições da empresa.",
             },
             time: {
                 title: "As horas passam a linhas de fatura",

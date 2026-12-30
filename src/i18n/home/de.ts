@@ -77,7 +77,7 @@ const copy: HomeCopy = {
         tablist: 'Land',
         shipping: 'Fünf Länder sind heute verfügbar. Ein neues Land bringt seine Datendateien in derselben Form mit, und die App liest sie ein.',
         platformsTitle: 'Bereits an die zugelassenen Plattformen Frankreichs angebunden',
-        platformsBody: 'Vier zugelassene Plattformen und Chorus Pro in Frankreich, das SdI in Italien und KSeF in Polen. Den Kanal wählen Sie in den Unternehmenseinstellungen.',
+        platformsBody: 'In der Beta: SUPER PDP und Iopole, mit Ihrem eigenen Konto, und Chorus Pro in Frankreich; KSeF in Polen; das SdI in Italien (Versand noch nicht getestet). Den Kanal wählen Sie in den Unternehmenseinstellungen.',
         platformsNote: 'Invoicerr ist Rechnungssoftware, selbst aber keine zugelassene Plattform: Es erstellt die Rechnung, die Plattform stellt sie zu.',
         sheetTitle: 'Unternehmenseinstellungen',
         sheetAsks: 'Was die App von einem Unternehmen in {country} abfragt',
@@ -93,10 +93,10 @@ const copy: HomeCopy = {
         email: 'E-Mail',
         hints: { siren: '9 oder 14 Ziffern', ustid: 'DE + 9 Ziffern' },
         channels: {
-            FR: 'Zugelassene Plattform, seit September 2026 Pflicht: SUPER PDP, Iopole, Billit oder Invopop. Chorus Pro für öffentliche Auftraggeber.',
+            FR: 'In der Beta: SUPER PDP oder Iopole, zugelassene Plattformen, mit Ihrem eigenen Konto; Chorus Pro für öffentliche Auftraggeber.',
             DE: 'PDF mit eingebettetem E-Rechnungs-XML.',
-            IT: 'Nationale Freigabe (Clearance) über zertifizierte E-Mail (PEC).',
-            PL: 'Nationale Freigabe: Die Steuerbehörde vergibt die Rechnungsnummer.',
+            IT: 'In der Beta: Nationale Freigabe (Clearance) über zertifizierte E-Mail (PEC). Versand noch nicht getestet.',
+            PL: 'In der Beta: Nationale Freigabe; die Steuerbehörde vergibt die Rechnungsnummer.',
             PT: 'PDF mit eingebettetem E-Rechnungs-XML.',
         },
     },
@@ -132,7 +132,7 @@ const copy: HomeCopy = {
         features: {
             clearance: {
                 title: 'Freigabe durch die Steuerbehörde',
-                body: 'Wo ein Land eine nationale Plattform betreibt, sendet Invoicerr die Rechnung darüber und verfolgt die Antwort. Der Kanal pro Land wird einmal in den Unternehmenseinstellungen gewählt.',
+                body: 'In der Beta: Wo ein Land eine nationale Plattform betreibt, sendet Invoicerr die Rechnung darüber und verfolgt die Antwort. Der Kanal pro Land wird einmal in den Unternehmenseinstellungen gewählt.',
             },
             time: {
                 title: 'Aus Stunden werden Rechnungspositionen',

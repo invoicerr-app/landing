@@ -77,7 +77,7 @@ const copy: HomeCopy = {
         tablist: 'Kraj',
         shipping: 'Pięć krajów działa już dziś. Nowy kraj to pliki danych w tym samym formacie, które aplikacja wczytuje.',
         platformsTitle: 'Już połączony z akredytowanymi platformami we Francji',
-        platformsBody: 'Cztery akredytowane platformy i Chorus Pro we Francji, SdI we Włoszech i KSeF w Polsce. Kanał wybierasz w ustawieniach firmy.',
+        platformsBody: 'W wersji beta: SUPER PDP i Iopole, z własnym kontem, oraz Chorus Pro we Francji; KSeF w Polsce; SdI we Włoszech (wysyłka jeszcze nieprzetestowana). Kanał wybierasz w ustawieniach firmy.',
         platformsNote: 'Invoicerr to program do fakturowania, a nie akredytowana platforma: tworzy fakturę, a platforma ją doręcza.',
         sheetTitle: 'Ustawienia firmy',
         sheetAsks: 'Dane, o które aplikacja prosi firmę: {country}',
@@ -93,10 +93,10 @@ const copy: HomeCopy = {
         email: 'E-mail',
         hints: { siren: '9 lub 14 cyfr', ustid: 'DE + 9 cyfr' },
         channels: {
-            FR: 'Akredytowana platforma, obowiązkowa od września 2026: SUPER PDP, Iopole, Billit lub Invopop. Chorus Pro dla odbiorców publicznych.',
+            FR: 'W wersji beta: SUPER PDP lub Iopole, akredytowane platformy, z własnym kontem; Chorus Pro dla odbiorców publicznych.',
             DE: 'PDF z załączonym plikiem XML e-faktury.',
-            IT: 'Centralny system krajowy, dostępny przez certyfikowaną pocztę elektroniczną (PEC).',
-            PL: 'Centralny system krajowy: urząd skarbowy zwraca numer faktury.',
+            IT: 'W wersji beta: centralny system krajowy, dostępny przez certyfikowaną pocztę elektroniczną (PEC). Wysyłka jeszcze nieprzetestowana.',
+            PL: 'W wersji beta: centralny system krajowy; urząd skarbowy zwraca numer faktury.',
             PT: 'PDF z załączonym plikiem XML e-faktury.',
         },
     },
@@ -132,7 +132,7 @@ const copy: HomeCopy = {
         features: {
             clearance: {
                 title: 'Przechodzi przez system skarbowy',
-                body: 'Tam, gdzie działa krajowa platforma, Invoicerr wysyła przez nią fakturę i śledzi odpowiedź. Kanał dla każdego kraju wybierasz raz, w ustawieniach firmy.',
+                body: 'W wersji beta: tam, gdzie działa krajowa platforma, Invoicerr wysyła przez nią fakturę i śledzi odpowiedź. Kanał dla każdego kraju wybierasz raz, w ustawieniach firmy.',
             },
             time: {
                 title: 'Godziny zamieniają się w pozycje faktury',

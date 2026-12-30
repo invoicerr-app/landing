@@ -12,7 +12,7 @@ export const platformGroups: PlatformGroup[] = [
         id: 'fr-approved',
         title: 'France, approved platforms',
         detail: 'Plateformes agréées registered by the French tax administration, for invoices between businesses.',
-        names: ['SUPER PDP', 'Iopole', 'Billit', 'Invopop'],
+        names: ['SUPER PDP', 'Iopole'],
     },
     {
         id: 'fr-public',
