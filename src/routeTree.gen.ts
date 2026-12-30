@@ -29,6 +29,8 @@ import { Route as EuropeEInvoicingMandatesRouteImport } from './routes/europe.e-
 import { Route as ERechnungXrechnungRouteImport } from './routes/e-rechnung_.xrechnung'
 import { Route as EInvoicingPeppolRouteImport } from './routes/e-invoicing.peppol'
 import { Route as EInvoicingEn16931RouteImport } from './routes/e-invoicing.en-16931'
+import { Route as CompareInvoiceNinjaRouteImport } from './routes/compare.invoice-ninja'
+import { Route as LangCompareInvoiceNinjaRouteImport } from './routes/$lang_.compare.invoice-ninja'
 
 const SitemapRoute = SitemapRouteImport.update({
   id: '/sitemap',
@@ -127,6 +129,16 @@ const EInvoicingPeppolRoute = EInvoicingPeppolRouteImport.update({
   path: '/e-invoicing/peppol',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CompareInvoiceNinjaRoute = CompareInvoiceNinjaRouteImport.update({
+  id: '/compare/invoice-ninja',
+  path: '/compare/invoice-ninja',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LangCompareInvoiceNinjaRoute = LangCompareInvoiceNinjaRouteImport.update({
+  id: '/$lang_/compare/invoice-ninja',
+  path: '/$lang/compare/invoice-ninja',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const EInvoicingEn16931Route = EInvoicingEn16931RouteImport.update({
   id: '/e-invoicing/en-16931',
   path: '/e-invoicing/en-16931',
@@ -144,6 +156,7 @@ export interface FileRoutesByFullPath {
   '/sitemap': typeof SitemapRoute
   '/e-invoicing/en-16931': typeof EInvoicingEn16931Route
   '/e-invoicing/peppol': typeof EInvoicingPeppolRoute
+  '/compare/invoice-ninja': typeof CompareInvoiceNinjaRoute
   '/e-rechnung/xrechnung': typeof ERechnungXrechnungRoute
   '/europe/e-invoicing-mandates': typeof EuropeEInvoicingMandatesRoute
   '/europe/vida': typeof EuropeVidaRoute
@@ -154,6 +167,7 @@ export interface FileRoutesByFullPath {
   '/waitlist/pl': typeof WaitlistPlRoute
   '/waitlist/pt': typeof WaitlistPtRoute
   '/waitlist': typeof WaitlistIndexRoute
+  '/$lang/compare/invoice-ninja': typeof LangCompareInvoiceNinjaRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -166,6 +180,7 @@ export interface FileRoutesByTo {
   '/sitemap': typeof SitemapRoute
   '/e-invoicing/en-16931': typeof EInvoicingEn16931Route
   '/e-invoicing/peppol': typeof EInvoicingPeppolRoute
+  '/compare/invoice-ninja': typeof CompareInvoiceNinjaRoute
   '/e-rechnung/xrechnung': typeof ERechnungXrechnungRoute
   '/europe/e-invoicing-mandates': typeof EuropeEInvoicingMandatesRoute
   '/europe/vida': typeof EuropeVidaRoute
@@ -176,6 +191,7 @@ export interface FileRoutesByTo {
   '/waitlist/pl': typeof WaitlistPlRoute
   '/waitlist/pt': typeof WaitlistPtRoute
   '/waitlist': typeof WaitlistIndexRoute
+  '/$lang/compare/invoice-ninja': typeof LangCompareInvoiceNinjaRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -189,6 +205,7 @@ export interface FileRoutesById {
   '/sitemap': typeof SitemapRoute
   '/e-invoicing/en-16931': typeof EInvoicingEn16931Route
   '/e-invoicing/peppol': typeof EInvoicingPeppolRoute
+  '/compare/invoice-ninja': typeof CompareInvoiceNinjaRoute
   '/e-rechnung_/xrechnung': typeof ERechnungXrechnungRoute
   '/europe/e-invoicing-mandates': typeof EuropeEInvoicingMandatesRoute
   '/europe/vida': typeof EuropeVidaRoute
@@ -199,6 +216,7 @@ export interface FileRoutesById {
   '/waitlist/pl': typeof WaitlistPlRoute
   '/waitlist/pt': typeof WaitlistPtRoute
   '/waitlist/': typeof WaitlistIndexRoute
+  '/$lang_/compare/invoice-ninja': typeof LangCompareInvoiceNinjaRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -213,6 +231,8 @@ export interface FileRouteTypes {
     | '/sitemap'
     | '/e-invoicing/en-16931'
     | '/e-invoicing/peppol'
+    | '/compare/invoice-ninja'
+    | '/$lang/compare/invoice-ninja'
     | '/e-rechnung/xrechnung'
     | '/europe/e-invoicing-mandates'
     | '/europe/vida'
@@ -235,6 +255,8 @@ export interface FileRouteTypes {
     | '/sitemap'
     | '/e-invoicing/en-16931'
     | '/e-invoicing/peppol'
+    | '/compare/invoice-ninja'
+    | '/$lang/compare/invoice-ninja'
     | '/e-rechnung/xrechnung'
     | '/europe/e-invoicing-mandates'
     | '/europe/vida'
@@ -257,6 +279,8 @@ export interface FileRouteTypes {
     | '/sitemap'
     | '/e-invoicing/en-16931'
     | '/e-invoicing/peppol'
+    | '/compare/invoice-ninja'
+    | '/$lang_/compare/invoice-ninja'
     | '/e-rechnung_/xrechnung'
     | '/europe/e-invoicing-mandates'
     | '/europe/vida'
@@ -280,6 +304,8 @@ export interface RootRouteChildren {
   SitemapRoute: typeof SitemapRoute
   EInvoicingEn16931Route: typeof EInvoicingEn16931Route
   EInvoicingPeppolRoute: typeof EInvoicingPeppolRoute
+  CompareInvoiceNinjaRoute: typeof CompareInvoiceNinjaRoute
+  LangCompareInvoiceNinjaRoute: typeof LangCompareInvoiceNinjaRoute
   ERechnungXrechnungRoute: typeof ERechnungXrechnungRoute
   EuropeEInvoicingMandatesRoute: typeof EuropeEInvoicingMandatesRoute
   EuropeVidaRoute: typeof EuropeVidaRoute
@@ -427,6 +453,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EInvoicingPeppolRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/compare/invoice-ninja': {
+      id: '/compare/invoice-ninja'
+      path: '/compare/invoice-ninja'
+      fullPath: '/compare/invoice-ninja'
+      preLoaderRoute: typeof CompareInvoiceNinjaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$lang_/compare/invoice-ninja': {
+      id: '/$lang_/compare/invoice-ninja'
+      path: '/$lang/compare/invoice-ninja'
+      fullPath: '/$lang/compare/invoice-ninja'
+      preLoaderRoute: typeof LangCompareInvoiceNinjaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/e-invoicing/en-16931': {
       id: '/e-invoicing/en-16931'
       path: '/e-invoicing/en-16931'
@@ -448,6 +488,8 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapRoute: SitemapRoute,
   EInvoicingEn16931Route: EInvoicingEn16931Route,
   EInvoicingPeppolRoute: EInvoicingPeppolRoute,
+  CompareInvoiceNinjaRoute: CompareInvoiceNinjaRoute,
+  LangCompareInvoiceNinjaRoute: LangCompareInvoiceNinjaRoute,
   ERechnungXrechnungRoute: ERechnungXrechnungRoute,
   EuropeEInvoicingMandatesRoute: EuropeEInvoicingMandatesRoute,
   EuropeVidaRoute: EuropeVidaRoute,

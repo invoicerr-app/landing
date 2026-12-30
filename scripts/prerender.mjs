@@ -78,6 +78,21 @@ function injectHead(shell, { title, description, canonical, jsonLd, lang, ogLoca
     return out
 }
 
+// A translation has the English catalog's keys, list lengths and `{markers}`. The types say the same,
+// but only for a file that declares them.
+function catalogProblems(english, copy, at = 'copy') {
+    if (typeof english === 'string') {
+        if (typeof copy !== 'string' || !copy.trim()) return [`${at}: missing text`]
+        const markers = (text) => (text.match(/\{\/?\w+\}/g) ?? []).sort().join(' ')
+        return markers(english) === markers(copy) ? [] : [`${at}: expected the markers ${markers(english) || '(none)'}`]
+    }
+    if (typeof copy !== 'object' || copy === null) return [`${at}: missing`]
+    const keys = new Set([...Object.keys(english), ...Object.keys(copy)])
+    return [...keys].flatMap((key) =>
+        key in english ? catalogProblems(english[key], copy[key], `${at}.${key}`) : [`${at}.${key}: not in the English catalog`],
+    )
+}
+
 const vite = await createServer({ root, server: { middlewareMode: true }, appType: 'custom', logLevel: 'warn' })
 
 try {
@@ -257,12 +272,76 @@ try {
         })
     }
 
+    // Content pages written in several home page languages (src/i18n/pages/): one page per catalog
+    // file, each naming all the others, x-default being English.
+    const { LOCALIZED_PAGES } = await vite.ssrLoadModule('/src/i18n/pages/index.ts')
+    const localizedPages = []
+    for (const definition of LOCALIZED_PAGES) {
+        const urlFor = (language) => `${SITE}${definition.pathFor(language)}`
+        const alternates = [
+            ...definition.languages.map((language) => ({ hreflang: LANGUAGE_INFO[language].tag, href: urlFor(language) })),
+            { hreflang: 'x-default', href: urlFor(DEFAULT_HOME_LANGUAGE) },
+        ]
+        for (const language of definition.languages) {
+            const { copy } = await definition.load(language)
+            const problems = catalogProblems(definition.english, copy)
+            if (problems.length) {
+                throw new Error(`${definition.path} in "${language}" differs from the English catalog:\n  ${problems.join('\n  ')}`)
+            }
+            const info = LANGUAGE_INFO[language]
+            const canonical = urlFor(language)
+            const url = definition.pathFor(language).replace(/\/$/, '')
+            localizedPages.push({
+                url,
+                outDir: path.join(root, 'dist', ...url.split('/').filter(Boolean)),
+                llms: language === DEFAULT_HOME_LANGUAGE,
+                // Added to dist/sitemap.xml below: a new language is one new file, nothing else.
+                generatedSitemap: true,
+                head: {
+                    title: copy.meta.title,
+                    description: copy.meta.description,
+                    canonical,
+                    lang: language === DEFAULT_HOME_LANGUAGE ? undefined : info.tag,
+                    ogLocale: info.ogLocale,
+                    dir: info.dir,
+                    alternates,
+                    jsonLd: {
+                        '@context': 'https://schema.org',
+                        '@graph': [
+                            organization,
+                            website,
+                            {
+                                '@type': 'WebPage',
+                                '@id': `${canonical}#webpage`,
+                                url: canonical,
+                                name: copy.meta.name,
+                                description: copy.meta.description,
+                                inLanguage: info.tag,
+                                isPartOf: { '@id': `${SITE}/#website` },
+                                breadcrumb: { '@id': `${canonical}#breadcrumb` },
+                            },
+                            {
+                                '@type': 'BreadcrumbList',
+                                '@id': `${canonical}#breadcrumb`,
+                                itemListElement: [
+                                    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+                                    { '@type': 'ListItem', position: 2, name: copy.meta.name, item: canonical },
+                                ],
+                            },
+                        ],
+                    },
+                },
+            })
+        }
+    }
+
     // The home page keeps its hand-written head as-is (no injectHead call): index.html already
     // carries the right <title>, description, canonical and JSON-LD for "/".
     const pages = [
         { url: '/', outDir: path.join(root, 'dist'), head: null, alternates: homeAlternates },
         ...homePages,
         ...contentPages,
+        ...localizedPages,
         ...waitlistPages,
         {
             url: '/sitemap',
@@ -298,7 +377,7 @@ try {
     // one is silent in production, so it stops the build instead.
     const sitemap = await readFile(path.join(root, 'public', 'sitemap.xml'), 'utf8')
     const inSitemap = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]))
-    const rendered = new Set(pages.map((page) => (page.url === '/' ? `${SITE}/` : `${SITE}${page.url}/`)))
+    const rendered = new Set(pages.filter((page) => !page.generatedSitemap).map((page) => (page.url === '/' ? `${SITE}/` : `${SITE}${page.url}/`)))
     const notInSitemap = [...rendered].filter((url) => !inSitemap.has(url))
     const notRendered = [...inSitemap].filter((url) => !rendered.has(url))
     if (notInSitemap.length || notRendered.length) {
@@ -306,6 +385,9 @@ try {
             `public/sitemap.xml and the rendered pages disagree.\n  rendered, not in the sitemap: ${notInSitemap.join(', ') || 'none'}\n  in the sitemap, not rendered: ${notRendered.join(', ') || 'none'}`,
         )
     }
+
+    const entries = localizedPages.map((page) => `  <url>\n    <loc>${SITE}${page.url}/</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`)
+    await writeFile(path.join(root, 'dist', 'sitemap.xml'), sitemap.replace('</urlset>', `${entries.join('')}</urlset>`))
 
     const turndown = new TurndownService({ headingStyle: 'atx', bulletListMarker: '-' })
     turndown.remove(['svg', 'picture', 'script', 'style'])
